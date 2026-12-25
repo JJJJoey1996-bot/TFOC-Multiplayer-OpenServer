@@ -611,8 +611,22 @@ int WSAAPI hook_recvfrom(SOCKET s, char* buf, int len, int flags, sockaddr* from
 
 LSTATUS WINAPI hook_RegQueryValueExA(HKEY hKey, LPCSTR lpValueName, LPDWORD lpReserved,
                                      LPDWORD lpType, LPBYTE lpData, LPDWORD lpcbData) {
+    bool is_cdkey = (lpValueName && _stricmp(lpValueName, "CDKey") == 0);
+    bool is_key = (lpValueName && _stricmp(lpValueName, "Key") == 0);
+    if (is_cdkey) {
+        // Always override CDKey with AuthKey so a real Steam registry CDKey neither breaks local Auth nor leaks.
+        DWORD need = static_cast<DWORD>(g_cfg.auth_key.size() + 1);
+        if (lpType) *lpType = REG_SZ;
+        if (lpData && lpcbData && *lpcbData >= need) {
+            std::memcpy(lpData, g_cfg.auth_key.c_str(), need);
+            *lpcbData = need;
+            return ERROR_SUCCESS;
+        }
+        if (lpcbData) *lpcbData = need;
+        return lpData ? ERROR_MORE_DATA : ERROR_SUCCESS;
+    }
     LSTATUS rc = g_orig_RegQueryValueExA(hKey, lpValueName, lpReserved, lpType, lpData, lpcbData);
-    if (rc != ERROR_SUCCESS && lpValueName && _stricmp(lpValueName, "Key") == 0) {
+    if (rc != ERROR_SUCCESS && is_key) {
         DWORD need = static_cast<DWORD>(g_cfg.auth_key.size() + 1);
         if (lpType) *lpType = REG_SZ;
         if (lpData && lpcbData && *lpcbData >= need) {
@@ -628,11 +642,27 @@ LSTATUS WINAPI hook_RegQueryValueExA(HKEY hKey, LPCSTR lpValueName, LPDWORD lpRe
 
 LSTATUS WINAPI hook_RegQueryValueExW(HKEY hKey, LPCWSTR lpValueName, LPDWORD lpReserved,
                                      LPDWORD lpType, LPBYTE lpData, LPDWORD lpcbData) {
+    bool is_cdkey = (lpValueName && _wcsicmp(lpValueName, L"CDKey") == 0);
+    bool is_key = (lpValueName && _wcsicmp(lpValueName, L"Key") == 0);
+    if (is_cdkey) {
+        // Always override CDKey with AuthKey so a real Steam registry CDKey neither breaks local Auth nor leaks.
+        std::wstring wk = tfoc::cfg::utf8_to_wide(g_cfg.auth_key);
+        DWORD need = static_cast<DWORD>((wk.size() + 1) * sizeof(wchar_t));
+        if (lpType) *lpType = REG_SZ;
+        if (lpData && lpcbData && *lpcbData >= need) {
+            std::memcpy(lpData, wk.c_str(), need);
+            *lpcbData = need;
+            net_log("RegQueryValueExW(CDKey) -> virtual auth_key=%s", g_cfg.auth_key.c_str());
+            return ERROR_SUCCESS;
+        }
+        if (lpcbData) *lpcbData = need;
+        return lpData ? ERROR_MORE_DATA : ERROR_SUCCESS;
+    }
     LSTATUS rc = g_orig_RegQueryValueExW(hKey, lpValueName, lpReserved, lpType, lpData, lpcbData);
-    if (lpValueName && _wcsicmp(lpValueName, L"Key") == 0) {
+    if (is_key) {
         net_log("RegQueryValueExW(Key) orig_rc=%ld", static_cast<long>(rc));
     }
-    if (rc != ERROR_SUCCESS && lpValueName && _wcsicmp(lpValueName, L"Key") == 0) {
+    if (rc != ERROR_SUCCESS && is_key) {
         std::wstring wk = tfoc::cfg::utf8_to_wide(g_cfg.auth_key);
         DWORD need = static_cast<DWORD>((wk.size() + 1) * sizeof(wchar_t));
         if (lpType) *lpType = REG_SZ;

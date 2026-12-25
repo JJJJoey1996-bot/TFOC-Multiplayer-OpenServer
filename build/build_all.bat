@@ -73,7 +73,7 @@ cl /nologo /std:c++20 /O2 /EHsc /MT /utf-8 /DUNICODE /D_UNICODE ^
     "%SRC%\tfoc_server\main.cpp" ^
     /Fo:"%OUT%\tfoc_server.obj" ^
     /Fe:"%OUT%\tfoc_server.exe" ^
-    /link /SUBSYSTEM:CONSOLE ws2_32.lib bcrypt.lib
+    /link /SUBSYSTEM:CONSOLE ws2_32.lib bcrypt.lib advapi32.lib
 if errorlevel 1 exit /b 1
 
 if not exist "%SWHDR%\isteamnetworkingsockets.h" (

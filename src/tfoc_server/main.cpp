@@ -53,6 +53,7 @@
 #include <vector>
 
 #pragma comment(lib, "ws2_32.lib")
+#pragma comment(lib, "advapi32.lib")
 
 namespace {
 
@@ -1931,6 +1932,27 @@ void handle_auth_client(SOCKET s) {
                     {"kDefaultKey", kDefaultKey},
                     {"Tiger192(cfg.auth_key)", tfoc::bd_crypto::tiger192_str(g_cfg.auth_key)},
                 };
+                // Belt-and-suspenders fallback: read local registry CDKey/Key without logging plaintext values.
+                auto read_reg_cand = [&](const wchar_t* subkey, const wchar_t* valname, REGSAM wow_flag, const char* label) {
+                    HKEY hk = nullptr;
+                    if (RegOpenKeyExW(HKEY_LOCAL_MACHINE, subkey, 0, KEY_READ | wow_flag, &hk) == ERROR_SUCCESS) {
+                        wchar_t wbuf[256]{};
+                        DWORD type = 0, cb = sizeof(wbuf) - sizeof(wchar_t);
+                        if (RegQueryValueExW(hk, valname, nullptr, &type, reinterpret_cast<LPBYTE>(wbuf), &cb) == ERROR_SUCCESS &&
+                            (type == REG_SZ || type == REG_EXPAND_SZ) && wbuf[0] != L'\0') {
+                            int n = WideCharToMultiByte(CP_UTF8, 0, wbuf, -1, nullptr, 0, nullptr, nullptr);
+                            if (n > 1) {
+                                std::string s(static_cast<size_t>(n - 1), '\0');
+                                WideCharToMultiByte(CP_UTF8, 0, wbuf, -1, s.data(), n, nullptr, nullptr);
+                                cand_keys.push_back({label, tfoc::bd_crypto::tiger192_str(s)});
+                            }
+                        }
+                        RegCloseKey(hk);
+                    }
+                };
+                read_reg_cand(L"SOFTWARE\\Activision\\Transformers Fall of Cybertron", L"CDKey", KEY_WOW64_32KEY, "Tiger192(reg_cdkey_32)");
+                read_reg_cand(L"SOFTWARE\\Activision\\Transformers Fall of Cybertron", L"CDKey", KEY_WOW64_64KEY, "Tiger192(reg_cdkey_64)");
+                read_reg_cand(L"SOFTWARE\\Activision\\TransformersWFC2", L"Key", KEY_WOW64_32KEY, "Tiger192(reg_key_32)");
                 for (const auto& [kname, k] : cand_keys) {
                     uint8_t dec[96];
                     std::memcpy(dec, enc96, 96);
