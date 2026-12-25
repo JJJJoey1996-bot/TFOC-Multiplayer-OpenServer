@@ -1,0 +1,44 @@
+# Build outputs
+out/
+build_out/
+build/out/
+*.obj
+*.res
+*.exe
+*.dll
+*.asi
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Archives & game binaries
+*.rar
+*.zip
+*.7z
+*.xxx
+*.int
+*.ttf
+steam_emu.ini
+
+# Third-party SDK headers (user-supplied)
+third_party/
+
+# Runtime logs & local state
+*.log
+*.tsv
+*.bin
+Save/
+publisher_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.vs/

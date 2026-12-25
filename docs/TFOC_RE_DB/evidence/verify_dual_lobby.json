@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "probe_rc": 0,
+  "probe_stdout": [
+    "PASS UDP IPDiscovery + NTDC(OPEN) + 4x 0x0E keepalive + 0x28->0x29 QoS + 0x0A->0x0C NATTrav",
+    "PASS Host + Client auth & LSG handshake",
+    "PASS Host bdFriends(9,14) + bdMessaging(11,2/4/7)",
+    "PASS Host createSession + update(6) + submitPerf(9)",
+    "PASS Bidirectional push (pt=7 47B/14B/43B-ca-rewrite + pt=6 bdSessionInvite) over UpstreamRelay!",
+    "PASS SaveVault isolation (host=99999, client=11111)",
+    "PASS deleteSession(21,3) + empty findSessions(21,5)",
+    "ALL DUAL-CLIENT LOBBY TESTS PASSED!"
+  ],
+  "probe_stderr": "",
+  "host_nattrav_injected": [
+    {
+      "dst_port": 56536,
+      "len": 29,
+      "op": 12
+    }
+  ],
+  "host_status": {
+    "ok": true,
+    "title_id": 18341,
+    "mode": "steam_relay",
+    "auth_port": 13075,
+    "lobby_port": 13074,
+    "stun_port": 13074,
+    "auth_clients": 0,
+    "lobby_clients": 1,
+    "stun_replies": 3,
+    "stun_keepalives": 4,
+    "stun_qos_pkts": 1,
+    "stun_qos_replies": 1,
+    "stun_nattrav_replies": 1,
+    "msg_channel_sends": 5,
+    "msg_user_sends": 1,
+    "push_msgs_sent": 5,
+    "push_invites_sent": 2,
+    "peers_count": 1,
+    "rooms_count": 1,
+    "hosted_room_id": "",
+    "joined_room_id": "",
+    "local_save": true,
+    "upstream_relay": false
+  },
+  "client_status": {
+    "ok": true,
+    "title_id": 18341,
+    "mode": "steam_relay",
+    "auth_port": 13175,
+    "lobby_port": 13174,
+    "stun_port": 13174,
+    "auth_clients": 0,
+    "lobby_clients": 0,
+    "stun_replies": 0,
+    "stun_keepalives": 0,
+    "stun_qos_pkts": 0,
+    "stun_qos_replies": 0,
+    "stun_nattrav_replies": 0,
+    "msg_channel_sends": 0,
+    "msg_user_sends": 0,
+    "push_msgs_sent": 5,
+    "push_invites_sent": 0,
+    "peers_count": 1,
+    "rooms_count": 0,
+    "hosted_room_id": "",
+    "joined_room_id": "",
+    "local_save": true,
+    "upstream_relay": true
+  },
+  "host_save": {
+    "ok": true,
+    "enabled": true,
+    "profile": "HostPrime",
+    "keys": 1,
+    "counters": 0,
+    "stats": 0,
+    "storage_files": []
+  },
+  "client_save": {
+    "ok": true,
+    "enabled": true,
+    "profile": "ClientJazz",
+    "keys": 1,
+    "counters": 0,
+    "stats": 0,
+    "storage_files": []
+  },
+  "host_peers": {
+    "ok": true,
+    "self_name": "HostPrime",
+    "local_in_room": false,
+    "local_session_id": "",
+    "peers": [
+      {
+        "steam_id": "76561198044235562",
+        "name": "ClientJazz",
+        "rp": "00000000000003ee2 1,5 2,13",
+        "session_id": "00000000000003ee",
+        "in_room": true,
+        "source": "steam_relay"
+      }
+    ]
+  },
+  "client_peers": {
+    "ok": true,
+    "self_name": "ClientJazz",
+    "local_in_room": false,
+    "local_session_id": "",
+    "peers": [
+      {
+        "steam_id": "76561199574509709",
+        "name": "HostPrime",
+        "rp": "",
+        "session_id": "",
+        "in_room": false,
+        "source": "steam_relay"
+      }
+    ]
+  },
+  "relay_peer_distinct": true,
+  "dw_survived_sync": true,
+  "renamed_self": "HostPrimeRenamed"
+}

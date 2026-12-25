@@ -1,0 +1,47 @@
+{
+  "host_initial": {
+    "pc_name": "TnPlayerControllerMultiplayer",
+    "pawn_name": "",
+    "wi_name": "TnWorldInfo",
+    "net_mode": 2,
+    "wi_time": 2.344,
+    "wi_max_phys_dt": 0.05,
+    "net_drivers": [
+      {
+        "name": "TDwNetDriver",
+        "addr": "0x1dc216c0",
+        "cli": 65536,
+        "inet": 65536,
+        "tick": 35,
+        "tmo": 20.0
+      }
+    ]
+  },
+  "host_after": {
+    "pc_name": "TnPlayerControllerMultiplayer",
+    "pawn_name": "",
+    "wi_name": "TnWorldInfo",
+    "net_mode": 2,
+    "wi_time": 20.106,
+    "wi_max_phys_dt": 0.05,
+    "net_drivers": [
+      {
+        "name": "TDwNetDriver",
+        "addr": "0x1dc216c0",
+        "cli": 65536,
+        "inet": 65536,
+        "tick": 35,
+        "tmo": 20.0
+      }
+    ]
+  },
+  "client": {
+    "pc_name": "",
+    "pawn_name": "",
+    "wi_name": "",
+    "net_mode": -1,
+    "wi_time": 0.0,
+    "wi_max_phys_dt": 0.0,
+    "net_drivers": []
+  }
+}

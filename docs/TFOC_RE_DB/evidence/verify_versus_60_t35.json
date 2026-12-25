@@ -1,0 +1,1107 @@
+{
+  "map": "MP_Array_BASE_m?game=TransContent.TnVersusGame?listen",
+  "mode": "smallwin",
+  "pid": 41732,
+  "cmd": [
+    "<FOC_ROOT>\\Transformers - Fall of Cybertron\\Binaries\\TFOC.exe",
+    "MP_Array_BASE_m?game=TransContent.TnVersusGame?listen",
+    "-windowed",
+    "-resx=640",
+    "-resy=360",
+    "-nosound",
+    "-unattended",
+    "-silent"
+  ],
+  "spawned_at_s": null,
+  "GEngine": "0x1a9f3100",
+  "PC": "0x3dfc1400",
+  "PC_name": "TnPlayerControllerMultiplayer",
+  "Pawn": "0x0",
+  "Pawn_name": "",
+  "WorldInfo": "0x30fce700",
+  "WorldInfo_name": "TnWorldInfo",
+  "GObjects_count": 104851,
+  "bool_masks_raw": {
+    "bClampListenServerTickRate": {
+      "addr": "0x94a18b0",
+      "words_28_50": [
+        "0x0",
+        "0x938ea00",
+        "0x7401001",
+        "0x0",
+        "0x4000",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bUpdateKinematicBonesFromAnimation": {
+      "addr": "0x12063430",
+      "words_28_50": [
+        "0x0",
+        "0x12063480",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x80000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bDynamicNetSpeed": {
+      "addr": "0xffabef0",
+      "words_28_50": [
+        "0x0",
+        "0xffabf40",
+        "0x36001001",
+        "0x0",
+        "0x14000",
+        "0x0",
+        "0x1000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bForceMeshObjectUpdates": {
+      "addr": "0x120639d0",
+      "words_28_50": [
+        "0x0",
+        "0x12063a20",
+        "0x1f801001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x20",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bPauseAnims": {
+      "addr": "0x12063840",
+      "words_28_50": [
+        "0x0",
+        "0x12063890",
+        "0x1f801001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bEnableFullAnimWeightBodies": {
+      "addr": "0x12063610",
+      "words_28_50": [
+        "0x0",
+        "0x12063660",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x2000000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bForceUpdateAttachmentsInTick": {
+      "addr": "0x120635c0",
+      "words_28_50": [
+        "0x0",
+        "0x12063610",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x1000000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bSkelCompFixed": {
+      "addr": "0x120634d0",
+      "words_28_50": [
+        "0x0",
+        "0x12063520",
+        "0x1f401001",
+        "0x0",
+        "0x2",
+        "0x0",
+        "0x200000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bUpdateJointsFromAnimation": {
+      "addr": "0x12063480",
+      "words_28_50": [
+        "0x0",
+        "0x120634d0",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x100000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bHasPhysicsAssetInstance": {
+      "addr": "0x120633e0",
+      "words_28_50": [
+        "0x0",
+        "0x12063430",
+        "0x1f401001",
+        "0x0",
+        "0x3",
+        "0x0",
+        "0x40000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bNotUpdatingKinematicDueToDistance": {
+      "addr": "0x12063250",
+      "words_28_50": [
+        "0x0",
+        "0x120632a0",
+        "0x1f401001",
+        "0x0",
+        "0x2",
+        "0x0",
+        "0x2000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bUpdateSkelWhenNotRendered": {
+      "addr": "0x120631b0",
+      "words_28_50": [
+        "0x0",
+        "0x12063200",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x800",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bSkipAllUpdateWhenPhysicsAsleep": {
+      "addr": "0x12063160",
+      "words_28_50": [
+        "0x0",
+        "0x120631b0",
+        "0x1f401001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x400",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bUseSingleBodyPhysics": {
+      "addr": "0x12063110",
+      "words_28_50": [
+        "0x0",
+        "0x12063160",
+        "0x1f401001",
+        "0x0",
+        "0x2",
+        "0x0",
+        "0x200",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bNoSkeletonUpdate": {
+      "addr": "0x12062ee0",
+      "words_28_50": [
+        "0x0",
+        "0x12063020",
+        "0x1f401001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x20",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bTimeStepEnabled": {
+      "addr": "0x1a6a9830",
+      "words_28_50": [
+        "0x0",
+        "0x1a6a9790",
+        "0x1e001001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x800",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724a20"
+      ]
+    },
+    "bRunTimeStep": {
+      "addr": "0x1a6a9790",
+      "words_28_50": [
+        "0x0",
+        "0x1a703070",
+        "0x1e001001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1a6a8ed0"
+      ]
+    },
+    "bSupportDoubleBufferedPhysics": {
+      "addr": "0x1a703250",
+      "words_28_50": [
+        "0x0",
+        "0x1a7032a0",
+        "0x1e001001",
+        "0x0",
+        "0x4001",
+        "0x0",
+        "0x80000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    }
+  },
+  "net_drivers": [
+    {
+      "name": "Default__TcpNetDriver",
+      "addr": "0x92acc00",
+      "vt": "0x1797408",
+      "ConnectionTimeout(+0x50)": 60.0,
+      "InitialConnectTimeout(+0x54)": 60.0,
+      "KeepAliveTime(+0x58)": 0.2,
+      "RelevantTimeout(+0x5C)": 5.0,
+      "ServerTravelPause(+0x64)": 4.0,
+      "MaxClientRate(+0x68)": 65536,
+      "MaxInternetClientRate(+0x6C)": 65536,
+      "NetServerMaxTickRate(+0x70)": 35,
+      "bClampListenServerTickRate(+0x74)": "0x0",
+      "NetConnectionClassName(+0x120)": "IpDrv.TcpipConnection"
+    },
+    {
+      "name": "Default__TDwNetDriver",
+      "addr": "0x918b440",
+      "vt": "0x1797570",
+      "ConnectionTimeout(+0x50)": 20.0,
+      "InitialConnectTimeout(+0x54)": 50.0,
+      "KeepAliveTime(+0x58)": 0.2,
+      "RelevantTimeout(+0x5C)": 5.0,
+      "ServerTravelPause(+0x64)": 4.0,
+      "MaxClientRate(+0x68)": 65536,
+      "MaxInternetClientRate(+0x6C)": 65536,
+      "NetServerMaxTickRate(+0x70)": 35,
+      "bClampListenServerTickRate(+0x74)": "0x0",
+      "NetConnectionClassName(+0x120)": "IpDrv.TDwConnection"
+    },
+    {
+      "name": "TDwNetDriver",
+      "addr": "0x1aea16c0",
+      "vt": "0x1797570",
+      "ConnectionTimeout(+0x50)": 20.0,
+      "InitialConnectTimeout(+0x54)": 50.0,
+      "KeepAliveTime(+0x58)": 0.2,
+      "RelevantTimeout(+0x5C)": 5.0,
+      "ServerTravelPause(+0x64)": 4.0,
+      "MaxClientRate(+0x68)": 65536,
+      "MaxInternetClientRate(+0x6C)": 65536,
+      "NetServerMaxTickRate(+0x70)": 35,
+      "bClampListenServerTickRate(+0x74)": "0x0",
+      "NetConnectionClassName(+0x120)": "IpDrv.TDwConnection"
+    }
+  ],
+  "game_infos": [
+    {
+      "name": "Default__GameInfo",
+      "addr": "0x9198880",
+      "vt": "0x173c9a0",
+      "MaxPlayers(+0x230)": 12,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 1.35,
+      "MinTimeMargin(+0x2B8)": -1.0,
+      "AdjustedNetSpeed(+0x2FC)": 0,
+      "TotalNetBandwidth(+0x304)": 500000,
+      "MinDynamicBandwidth(+0x308)": 32000,
+      "MaxDynamicBandwidth(+0x30C)": 65536
+    },
+    {
+      "name": "TnVersusGame",
+      "addr": "0x31134c00",
+      "vt": "0x17a1f70",
+      "MaxPlayers(+0x230)": 12,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 1.35,
+      "MinTimeMargin(+0x2B8)": -1.0,
+      "AdjustedNetSpeed(+0x2FC)": 65536,
+      "TotalNetBandwidth(+0x304)": 500000,
+      "MinDynamicBandwidth(+0x308)": 32000,
+      "MaxDynamicBandwidth(+0x30C)": 65536
+    },
+    {
+      "name": "WI_Game:UnusedProbe0",
+      "addr": "0x34a17880",
+      "vt": "0x450044",
+      "MaxPlayers(+0x230)": 114,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 0.0,
+      "MinTimeMargin(+0x2B8)": 0.0,
+      "AdjustedNetSpeed(+0x2FC)": -1,
+      "TotalNetBandwidth(+0x304)": 497162360,
+      "MinDynamicBandwidth(+0x308)": 479768992,
+      "MaxDynamicBandwidth(+0x30C)": 463818048
+    }
+  ],
+  "WI_game_probe": {
+    "+0x3E8": "0x34a17880",
+    "+0x3E8_name": "UnusedProbe0",
+    "+0x3EC": "0xf",
+    "+0x3EC_name": ""
+  },
+  "WorldInfo_live": {
+    "bFlags(+0x1E0)": "0x2654",
+    "TimeDilation(+0x37C)": 1.0,
+    "TimeSeconds(+0x380)": 36.8533,
+    "RealTimeSeconds(+0x384)": 41.811,
+    "DeltaSeconds(+0x38C)": 0.016667,
+    "NetMode(+0x3E4)": 2,
+    "DefaultGravityZ(+0x418)": -2940.0,
+    "RBPhysicsGravityScaling(+0x420)": 1.0,
+    "MoveRepSize(+0x438)": 42.0,
+    "TimeStepSeconds(+0x458)": 0.033,
+    "CameraTimeStepSeconds(+0x45C)": 0.016667,
+    "MaxPhysicsDeltaTime(+0x508)": 0.05,
+    "PhysicsSceneTiming(+0x50C)_hex": "010000008988883c05000000ccbaa73b",
+    "PhysicsSceneTiming_f32": [
+      0.0,
+      0.01667,
+      0.0,
+      0.00512
+    ],
+    "Game_ptr(+0x3F0_search)": null
+  },
+  "PC_live": {
+    "bFlags(+0x360)": "0x10004100",
+    "bDynamicNetSpeed_ON": false,
+    "MaxResponseTime(+0x36C)": 0.125,
+    "TimeMargin(+0x3E0)": 0.0,
+    "MaxTimeMargin(+0x3E8)": 0.0,
+    "MaxAutonomousMoveDeltaTime(+0x400)": 0.037,
+    "MaxAutonomousMoveIterations(+0x404)": 3,
+    "ProgressTimeOut(+0x458)": 8.0
+  },
+  "active_skel_count": 48,
+  "pai_skel_count": 2,
+  "ticking_skel_count": 12,
+  "active_pawns_found": [],
+  "active_skels": [
+    {
+      "addr": "0x1ddeb800",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_CTFflag_SKEL",
+      "PhysicsAsset(+0x254)": "AP_CTFflag_PHYSYS",
+      "PhysicsAssetInstance(+0x258)": "0x311644c0",
+      "PAI_BodiesNum": 2,
+      "PAI_m_havokRagdoll(+0x70)": "0x34a14b60",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x1",
+      "body0": {
+        "addr": "0x3116edb0",
+        "name": "RB_BodyInstance",
+        "HavokRB(+0x50)": "0x95a0f00",
+        "HavokShape(+0x54)": "0x0",
+        "PhysicsWorldHandle(+0x48)": "0x1",
+        "bFlags(+0x68)": "0x680",
+        "Vel(+0x30)": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "flags_1F4": "0x102c0102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": true,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1ddeb400",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_CTFflag_SKEL",
+      "PhysicsAsset(+0x254)": "AP_CTFflag_PHYSYS",
+      "PhysicsAssetInstance(+0x258)": "0x31164600",
+      "PAI_BodiesNum": 2,
+      "PAI_m_havokRagdoll(+0x70)": "0x34a14b00",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x1",
+      "body0": {
+        "addr": "0x3116eed0",
+        "name": "RB_BodyInstance",
+        "HavokRB(+0x50)": "0x95a1400",
+        "HavokShape(+0x54)": "0x0",
+        "PhysicsWorldHandle(+0x48)": "0x1",
+        "bFlags(+0x68)": "0x680",
+        "Vel(+0x30)": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "flags_1F4": "0x102c0102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": true,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1ddec400",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "NEU_EnergonTotem_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": false,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1ddec000",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "NEU_EnergonTotem_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": false,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1ddebc00",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "NEU_EnergonTotem_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": false,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x31132400",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_HeadHunterSphere_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": false,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x31131000",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_HeadHunterSphere_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": false,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x31130400",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_HeadHunterSphere_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": false,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x31130c00",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_HeadHunterSphere_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": false,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x31131400",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_HeadHunterSphere_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F4_decoded": {
+        "bNoSkeletonUpdate": false,
+        "bUseSingleBodyPhysics": false,
+        "bSkipAllUpdateWhenPhysicsAsleep": false,
+        "bUpdateSkelWhenNotRendered": false,
+        "bNotUpdatingKinematicDueToDistance": false,
+        "bHasPhysicsAssetInstance": false,
+        "bUpdateKinematicBonesFromAnimation": true,
+        "bUpdateJointsFromAnimation": false,
+        "bSkelCompFixed": true,
+        "bForceUpdateAttachmentsInTick": false,
+        "bEnableFullAnimWeightBodies": false
+      },
+      "flags_1F8": "0x10",
+      "flags_1F8_decoded": {
+        "bPauseAnims": false,
+        "bForceMeshObjectUpdates": false
+      },
+      "flags_2AC": "0x2e",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 2,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 1,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    }
+  ],
+  "pst_samples": [
+    [
+      36.8533,
+      1,
+      0.016667,
+      5,
+      0.005119
+    ],
+    [
+      36.8699,
+      1,
+      0.016667,
+      5,
+      0.005119
+    ],
+    [
+      36.8866,
+      1,
+      0.016667,
+      5,
+      0.005119
+    ],
+    [
+      36.9033,
+      1,
+      0.016667,
+      5,
+      0.00512
+    ],
+    [
+      36.9199,
+      1,
+      0.016667,
+      5,
+      0.005121
+    ],
+    [
+      36.9366,
+      1,
+      0.016667,
+      5,
+      0.005121
+    ],
+    [
+      36.9533,
+      1,
+      0.016667,
+      5,
+      0.005121
+    ],
+    [
+      36.9699,
+      1,
+      0.016667,
+      5,
+      0.005121
+    ],
+    [
+      36.9866,
+      1,
+      0.016667,
+      5,
+      0.005122
+    ],
+    [
+      37.0033,
+      1,
+      0.016667,
+      5,
+      0.005122
+    ],
+    [
+      37.0199,
+      1,
+      0.016667,
+      5,
+      0.005122
+    ],
+    [
+      37.0366,
+      1,
+      0.016667,
+      5,
+      0.005122
+    ],
+    [
+      37.0533,
+      1,
+      0.016667,
+      5,
+      0.005122
+    ],
+    [
+      37.0699,
+      1,
+      0.016667,
+      5,
+      0.005122
+    ],
+    [
+      37.0866,
+      1,
+      0.016667,
+      5,
+      0.005123
+    ]
+  ],
+  "frame_stats": {
+    "polls": 1207,
+    "sample_sec": 3.002,
+    "unique_TimeSeconds_frames": 181,
+    "measured_fps": 60.3,
+    "dt_min_ms": 16.667,
+    "dt_median_ms": 16.667,
+    "dt_p99_ms": 16.682,
+    "dt_max_ms": 16.687
+  },
+  "skel_tick_summary": {
+    "0x1ddeb800": {
+      "mesh": "AP_CTFflag_SKEL",
+      "pai_bodies": 2,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1ddeb400": {
+      "mesh": "AP_CTFflag_SKEL",
+      "pai_bodies": 2,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1ddec400": {
+      "mesh": "NEU_EnergonTotem_SKEL",
+      "pai_bodies": 0,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1ddec000": {
+      "mesh": "NEU_EnergonTotem_SKEL",
+      "pai_bodies": 0,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1ddebc00": {
+      "mesh": "NEU_EnergonTotem_SKEL",
+      "pai_bodies": 0,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x31132400": {
+      "mesh": "AP_HeadHunterSphere_SKEL",
+      "pai_bodies": 0,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x31131000": {
+      "mesh": "AP_HeadHunterSphere_SKEL",
+      "pai_bodies": 0,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x31130400": {
+      "mesh": "AP_HeadHunterSphere_SKEL",
+      "pai_bodies": 0,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x31130c00": {
+      "mesh": "AP_HeadHunterSphere_SKEL",
+      "pai_bodies": 0,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x31131400": {
+      "mesh": "AP_HeadHunterSphere_SKEL",
+      "pai_bodies": 0,
+      "tick_changes": 0,
+      "frames_observed": 181,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    }
+  },
+  "pawn_loc_samples_head": [],
+  "pawn_loc_samples_tail": [],
+  "GEngine_caps": {
+    "MaxFPSInt(+0x590)": 60,
+    "MaxSmoothedFrameRate(+0x664)": 60.0,
+    "MinSmoothedFrameRate(+0x668)": 15.0,
+    "NetClientTicksPerSecond(+0x510)": 200.0
+  }
+}

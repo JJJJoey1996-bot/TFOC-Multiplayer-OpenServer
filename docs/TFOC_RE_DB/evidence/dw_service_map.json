@@ -1,0 +1,182 @@
+[
+  {
+    "call_va": "0xf21c77",
+    "service_id": 23,
+    "rpc": "bdCounter::incrementCounters"
+  },
+  {
+    "call_va": "0xf21d9c",
+    "service_id": 23,
+    "rpc": "bdCounter::getCounterTotals"
+  },
+  {
+    "call_va": "0xf21ff4",
+    "service_id": 21,
+    "rpc": "bdMatchMaking::createSession"
+  },
+  {
+    "call_va": "0xf2211e",
+    "service_id": 21,
+    "rpc": "bdMatchMaking::deleteSession"
+  },
+  {
+    "call_va": "0xf2223e",
+    "service_id": 21,
+    "rpc": "bdMatchMaking::findSessionFromID"
+  },
+  {
+    "call_va": "0xf22370",
+    "service_id": 21,
+    "rpc": "bdMatchMaking::findSessions"
+  },
+  {
+    "call_va": "0xf2254f",
+    "service_id": 21,
+    "rpc": "bdMatchMaking::submitPerformance"
+  },
+  {
+    "call_va": "0xf22709",
+    "service_id": 21,
+    "rpc": "bdMatchMaking::submitPerformance"
+  },
+  {
+    "call_va": "0xf2287c",
+    "service_id": 21,
+    "rpc": "bdMatchMaking::getPerformanceValues"
+  },
+  {
+    "call_va": "0xf22a0e",
+    "service_id": 21,
+    "rpc": "bdMatchMaking::startNotifyTask"
+  },
+  {
+    "call_va": "0xf22e7e",
+    "service_id": 12,
+    "rpc": "bdTitleUtilities::getServerTime"
+  },
+  {
+    "call_va": "0xf22f9e",
+    "service_id": 28,
+    "rpc": "bdGroup::setGroups"
+  },
+  {
+    "call_va": "0xf234f3",
+    "service_id": 4,
+    "rpc": "bdStats::writeStats"
+  },
+  {
+    "call_va": "0xf23611",
+    "service_id": 4,
+    "rpc": "bdStats::readStatsByRank"
+  },
+  {
+    "call_va": "0xf23781",
+    "service_id": 4,
+    "rpc": "bdStats::readStatsByPivot"
+  },
+  {
+    "call_va": "0xf238fc",
+    "service_id": 4,
+    "rpc": "bdStats::readStatsByEntityID"
+  },
+  {
+    "call_va": "0xf23ac1",
+    "service_id": 10,
+    "rpc": "bdStorage::uploadFile"
+  },
+  {
+    "call_va": "0xf23caf",
+    "service_id": 10,
+    "rpc": "bdStorage::removeFile"
+  },
+  {
+    "call_va": "0xf23e52",
+    "service_id": 10,
+    "rpc": "bdStorage::getFile"
+  },
+  {
+    "call_va": "0xf23fee",
+    "service_id": 10,
+    "rpc": "bdStorage::listFilesByOwner"
+  },
+  {
+    "call_va": "0xf241d2",
+    "service_id": 10,
+    "rpc": "bdStorage::getPublisherFile"
+  },
+  {
+    "call_va": "0xf248f6",
+    "service_id": 15,
+    "rpc": "bdKeyArchive::write"
+  },
+  {
+    "call_va": "0xf24acc",
+    "service_id": 15,
+    "rpc": "bdKeyArchive::read"
+  },
+  {
+    "call_va": "0xf24e31",
+    "service_id": 6,
+    "rpc": "bdMessaging::getNotifications"
+  },
+  {
+    "call_va": "0xf24fae",
+    "service_id": 11,
+    "rpc": "bdMessaging::createChatChannel"
+  },
+  {
+    "call_va": "0xf250ce",
+    "service_id": 11,
+    "rpc": "bdMessaging::subscribeToChannel"
+  },
+  {
+    "call_va": "0xf2521e",
+    "service_id": 11,
+    "rpc": "bdMessaging::unsubscribeFromChannel"
+  },
+  {
+    "call_va": "0xf2536a",
+    "service_id": 11,
+    "rpc": "bdMessaging::sendToChannel"
+  },
+  {
+    "call_va": "0xf254ca",
+    "service_id": 11,
+    "rpc": "bdMessaging::whisperToChannelMember"
+  },
+  {
+    "call_va": "0xf27a1a",
+    "service_id": 9,
+    "rpc": "bdFriends::proposeFriendship"
+  },
+  {
+    "call_va": "0xf27bb2",
+    "service_id": 9,
+    "rpc": "bdFriends::proposeFriendships"
+  },
+  {
+    "call_va": "0xf27d6c",
+    "service_id": 9,
+    "rpc": "bdFriends::getIncomingProposals"
+  },
+  {
+    "call_va": "0xf27ede",
+    "service_id": 9,
+    "rpc": "bdFriends::acceptProposal"
+  },
+  {
+    "call_va": "0xf2802e",
+    "service_id": 9,
+    "rpc": "bdFriends::rejectProposal"
+  },
+  {
+    "call_va": "0xf2817e",
+    "service_id": 9,
+    "rpc": "bdFriends::removeFriend"
+  },
+  {
+    "call_va": "0xf282ce",
+    "service_id": 9,
+    "rpc": "bdFriends::removeAllFriends"
+  }
+]

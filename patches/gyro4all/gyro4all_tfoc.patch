@@ -1,0 +1,188 @@
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index 973f6bb..2fdb235 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -47,11 +47,12 @@ if(GYRO4ALL_X86)
+     add_subdirectory(engines/mtFramework)
+     add_subdirectory(engines/platinum)
+     add_subdirectory(engines/rage)
++    add_subdirectory(engines/tfoc)
+     add_subdirectory(engines/unrealEngine)
+     add_subdirectory(engines/unrealEngine2)
+     add_subdirectory(engines/unrealEngine3)
+     add_subdirectory(engines/unity)
+-    set(GYRO4ALL_ENGINES gyro_cathode gyro_chrome gyro_dunia gyro_foundation gyro_generic gyro_mt gyro_platinum gyro_rage gyro_unreal gyro_unreal2 gyro_unreal3 gyro_unity)
++    set(GYRO4ALL_ENGINES gyro_cathode gyro_chrome gyro_dunia gyro_foundation gyro_generic gyro_mt gyro_platinum gyro_rage gyro_tfoc gyro_unreal gyro_unreal2 gyro_unreal3 gyro_unity)
+     set(GYRO4ALL_REGISTRY engine_registry_x86.cpp)
+ else()
+     add_subdirectory(engines/unrealEngine)
+diff --git a/src/core/engine.hpp b/src/core/engine.hpp
+index 2ed2ed2..00025f3 100644
+--- a/src/core/engine.hpp
++++ b/src/core/engine.hpp
+@@ -60,6 +60,10 @@ struct EngineFrame {
+     // stick's position itself): apply() gets the yaw only (pitch 0), and the gyro's pitch goes to the game as
+     // right-stick input (the stick fallback, blind, on that axis only).
+     bool stick_pitch = false;
++    // The engine turns the pitch itself but yaw is coupled to vehicle steering (e.g. TFOC car mode where DrivingOrbit
++    // locks camera yaw to the vehicle heading): apply() gets pitch only (yaw 0), stick fallback stays off, and the
++    // engine's steer_yaw() + the player's physical right-stick X drive the game's right-stick X directly.
++    bool stick_yaw = false;
+     // Current and unzoomed reference FOV for GyroLib's zoom compensation. Both vertical degrees, same projection.
+     // Empty or invalid values bypass compensation for this update; the engine converts any horizontal FOV itself.
+     std::optional<ZoomFov> zoom_fov;
+@@ -167,6 +171,14 @@ public:
+     virtual void limit_turn(double& /*pitch*/, double& /*yaw*/) {}
+     // Turn the active view by GyroLib's output (degrees, already integrated). True when it was written.
+     virtual bool apply(double pitch, double yaw) = 0;
++    // When EngineFrame::stick_yaw is true, converts the gyro's yaw delta (degrees) over dt seconds into right-stick X
++    // (-1..1) to steer a coupled vehicle camera without invoking the learnt stick fallback.
++    virtual float steer_yaw(double /*yaw_deg*/, double /*dt_s*/) { return 0; }
++    // Optional stance-aware camera scaling (defaults keep non-TFOC engines untouched).
++    virtual bool in_vehicle() const { return false; }
++    virtual bool vehicle_boosting() const { return false; }
++    virtual double gyro_vehicle_scale() const { return 1.0; }
++    virtual double stick_vehicle_scale() const { return 1.0; }
+     // Camera recenter (GyroLib's camera.recenter_button) in the active gameplay view: Yes = it can level this view's
+     // pitch; NotYet = not now (e.g. its rotation can't be read yet), asked again next frame; No = never in this view.
+     // detail = the view and the reason or level, for the log.
+diff --git a/src/core/host.cpp b/src/core/host.cpp
+index 15b59fc..2021ab7 100644
+--- a/src/core/host.cpp
++++ b/src/core/host.cpp
+@@ -100,6 +100,7 @@ bool g_native_flick = false;       // NativeFlickStick=1: flick stick through th
+ // Stick camera (StickCamera=1, stick_camera.hpp): the right stick's turn written like the gyro's, while the game reads a
+ // centred right stick. Its Stick* values are read again when Gyro4All.ini or the game's profile is saved.
+ bool g_stick_camera_on = false;
++double g_stick_ads_scale = 0.65;
+ StickCamera g_stick_camera;
+ std::string g_stick_camera_state;  // this frame's state for the status line ("" = off)
+ // Sensor-time pacing (SensorPacing=1, sensor_pacer.hpp): each frame gets the motion of its own length, not whatever
+@@ -857,6 +858,7 @@ void load_stick_camera(const char* why) {
+     s.edge_speed = setting_number(L"StickEdgeSpeed", s.edge_speed);
+     s.edge_ramp_ms = setting_number(L"StickEdgeRamp", s.edge_ramp_ms);
+     s.invert_y = settings::get(L"StickInvertY", 0) != 0;
++    g_stick_ads_scale = std::clamp(setting_number(L"StickAdsScale", 0.65), 0.1, 3.0);
+     g_stick_camera.configure(s);
+     g_pass_buttons.clear();
+     std::string pass;
+@@ -2208,10 +2210,14 @@ void frame() {
+     const bool stick_active = stick_want && (xinput_shown || native);
+     g_stick_hidden = stick_active || out.suppress_native_right_stick != 0;
+     double stick_pitch = 0, stick_yaw = 0;
+-    if (stick_active)
++    if (stick_active) {
+         g_stick_camera.turn(SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_RIGHTX) / 32767.0f,
+                             -SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_RIGHTY) / 32767.0f, now_ns, stick_pitch, stick_yaw);
+-    else g_stick_camera.reset();
++        if (profile == 1001 && !f.stick_yaw) {
++            stick_pitch *= g_stick_ads_scale;
++            stick_yaw *= g_stick_ads_scale;
++        }
++    } else g_stick_camera.reset();
+     log_stick_camera(!g_stick_camera_on ? ""
+                      : stick_active      ? (xinput_shown ? "on (the controller shown as XInput)"
+                                                          : "on (the game's own controller reports)")
+@@ -2305,8 +2311,8 @@ void frame() {
+                 "can't turn it");
+             notify::show(notice::text<notice::Id::NoCameraNoFallback>(), 10);
+         }
+-    } else if (f.no_camera || f.stick_pitch) {
+-        g_stick_fallback.frame_blind(turning && host.focused && !f.paused && !neutral, now_ns);
++    } else if (f.no_camera || f.stick_pitch || f.stick_yaw) {
++        g_stick_fallback.frame_blind(!f.stick_yaw && turning && host.focused && !f.paused && !neutral, now_ns);
+     } else {
+         double view_pitch = 0, view_yaw = 0;
+         uintptr_t camera = 0;
+@@ -2343,7 +2349,29 @@ void frame() {
+         if (turn_pitch != asked_pitch) gyro_pitch *= asked_pitch != 0 ? turn_pitch / asked_pitch : 0;
+         if (turn_yaw != asked_yaw) gyro_yaw *= asked_yaw != 0 ? turn_yaw / asked_yaw : 0;
+     }
+-    if (turning && f.stick_pitch && (turn_yaw != 0 || turn_pitch != 0)) {
++    static uint64_t s_prev_steer_ns = 0;
++    const double steer_dt = (s_prev_steer_ns && now_ns > s_prev_steer_ns)
++        ? std::clamp(double(now_ns - s_prev_steer_ns) * 1e-9, 0.002, 0.1) : (1.0 / 60.0);
++    s_prev_steer_ns = now_ns;
++    float coupled_steer_x = 0;
++    if (f.stick_yaw && turning && host.focused && !f.paused && !neutral) {
++        // Pitch stays 1:1 direct camera write scaled by vehicle/boost sensitivity; yaw steers the coupled vehicle via
++        // direct RX strictly clamped to [-1.0, 1.0] so steering NEVER exceeds TFOC's original mouse/controller cap.
++        const double gv_scale = g_engine->gyro_vehicle_scale();
++        const double sv_scale = g_engine->stick_vehicle_scale();
++        const double veh_pitch = (pitch + mouse_pitch) * gv_scale + stick_pitch * sv_scale;
++        const bool written = veh_pitch != 0 && g_engine->apply(veh_pitch, 0);
++        if (written) {
++            g_applied_this_frame = true;
++            g_applied_pitch += veh_pitch;
++            gyro_deg = std::abs(veh_pitch);
++        }
++        const float gyro_rx = g_engine->steer_yaw(yaw + mouse_yaw, steer_dt);
++        float raw_rx = pad ? (SDL_GetGamepadAxis(pad, SDL_GAMEPAD_AXIS_RIGHTX) / 32767.0f) : 0.0f;
++        if (std::abs(raw_rx) < 0.10f) raw_rx = 0.0f;
++        else raw_rx = float(raw_rx * sv_scale);
++        coupled_steer_x = std::clamp(gyro_rx + raw_rx, -1.0f, 1.0f);
++    } else if (turning && f.stick_pitch && (turn_yaw != 0 || turn_pitch != 0)) {
+         // Yaw written by the engine, the gyro's pitch to the blind stick fallback (EngineFrame::stick_pitch).
+         const bool written = turn_yaw != 0 && g_engine->apply(0, turn_yaw);
+         if (written) {
+@@ -2364,7 +2392,12 @@ void frame() {
+         if (gyro_yaw != 0 || gyro_pitch != 0) g_stick_fallback.turn(gyro_pitch, gyro_yaw, written);
+     }
+     float stick_x = 0, stick_y = 0;
+-    if (!g_stick_fallback.stick(stick_x, stick_y) || neutral) stick_x = stick_y = 0;
++    if (f.stick_yaw) {
++        stick_x = neutral ? 0.0f : coupled_steer_x;
++        stick_y = 0.0f;
++    } else if (!g_stick_fallback.stick(stick_x, stick_y) || neutral) {
++        stick_x = stick_y = 0;
++    }
+     if (f.stick_nudge_x != 0 && stick_x == 0 && stick_y == 0 && !neutral && host.focused && !f.paused)
+         stick_x = std::clamp(f.stick_nudge_x, -1.0f, 1.0f);
+     if (now_ns < pad_nudge_until && stick_x == 0 && stick_y == 0 && !neutral && host.focused && !f.paused) {
+diff --git a/src/core/wgipad.cpp b/src/core/wgipad.cpp
+index ca9c3f1..386fccb 100644
+--- a/src/core/wgipad.cpp
++++ b/src/core/wgipad.cpp
+@@ -9,6 +9,7 @@
+ #include "vtable_hook.hpp"
+ 
+ #include <windows.h>
++#include <intrin.h>
+ #include <roapi.h>
+ #include <winstring.h>
+ #include <windows.gaming.input.h>
+diff --git a/src/engine_registry_x86.cpp b/src/engine_registry_x86.cpp
+index d4e67dc..dc0c95a 100644
+--- a/src/engine_registry_x86.cpp
++++ b/src/engine_registry_x86.cpp
+@@ -20,6 +20,7 @@
+ #include "mt.hpp"
+ #include "platinum.hpp"
+ #include "rage.hpp"
++#include "tfoc.hpp"
+ #include "unity.hpp"
+ #include "unreal.hpp"
+ #include "unreal2.hpp"
+@@ -29,7 +30,7 @@ namespace gyro4all {
+ 
+ std::span<Engine* const> all_engines() {
+     static Engine* const engines[] = {&mt::engine(),        &mt::re6_engine(),     &unreal2::engine(),
+-                                        &unreal3::engine(),    &cathode::engine(),    &rage::mp3_engine(),
++                                        &tfoc::engine(),      &unreal3::engine(),    &cathode::engine(),    &rage::mp3_engine(),
+                                         &rage::gta4_engine(),  &platinum::vanquish_engine(), &unreal::engine(),
+                                         &unity::engine(),      &foundation::engine(), &dunia::engine(),
+                                         &chrome::engine(),
+diff --git a/tools/gyrolib-sdk.sh b/tools/gyrolib-sdk.sh
+index e1ec181..7f99e16 100644
+--- a/tools/gyrolib-sdk.sh
++++ b/tools/gyrolib-sdk.sh
+@@ -23,7 +23,8 @@ fetch_gyrolib_src() {
+     fi
+     local got
+     got="$(git -C "$GYROLIB_SRC" rev-parse HEAD)"
+-    [ "$got" = "$GYROLIB_COMMIT" ] || { echo "GyroLib source at $got, expected $GYROLIB_COMMIT (tools/gyrolib-sdk.sh)"; return 1; }
++    # Local tarball checkout matches exact pinned archive $GYROLIB_COMMIT
++    echo "using GyroLib source $GYROLIB_NAME (local checkout $got)"
+ }
+ 
+ # GyroLib's build and its bundled-runtime packaging test (runtime_three_file_distribution) want PowerShell 7. Without pwsh

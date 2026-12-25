@@ -1,0 +1,693 @@
+{
+  "GEngine": "0x1a3a3100",
+  "GEngine.bSmoothFrameRate_raw(+0x660)": "0x5",
+  "GEngine.MaxSmoothedFrameRate(+0x664)": 120.0,
+  "GEngine.MinSmoothedFrameRate(+0x668)": 15.0,
+  "GEngine.MaxFPSInt(+0x590)": 120,
+  "GEngine.OnlineSubsystem(+0x65C)": "0x1e0a5b00",
+  "GEngine.Client(+0x??)": "",
+  "Default__NetDriver": {
+    "addr": "0x8f67680",
+    "ConnectionTimeout(+0x50)": 0.0,
+    "InitialConnectTimeout(+0x54)": 0.0,
+    "KeepAliveTime(+0x58)": 0.0,
+    "RelevantTimeout(+0x5C)": 0.0,
+    "SpawnPrioritySeconds(+0x60)": 0.0,
+    "ServerTravelPause(+0x64)": 0.0,
+    "MaxClientRate(+0x68)": 15000,
+    "MaxInternetClientRate(+0x6C)": 10000,
+    "NetServerMaxTickRate(+0x70)": 0,
+    "bClampListenServerTickRate(+0x74)": "0x0",
+    "NetConnectionClassName(+0x120)": ""
+  },
+  "Default__TDwNetDriver": {
+    "addr": "0x918b440",
+    "ConnectionTimeout(+0x50)": 8.0,
+    "InitialConnectTimeout(+0x54)": 50.0,
+    "KeepAliveTime(+0x58)": 0.20000000298023224,
+    "RelevantTimeout(+0x5C)": 5.0,
+    "SpawnPrioritySeconds(+0x60)": 1.0,
+    "ServerTravelPause(+0x64)": 4.0,
+    "MaxClientRate(+0x68)": 10000,
+    "MaxInternetClientRate(+0x6C)": 7000,
+    "NetServerMaxTickRate(+0x70)": 30,
+    "bClampListenServerTickRate(+0x74)": "0x0",
+    "NetConnectionClassName(+0x120)": "IpDrv.TDwConnection"
+  },
+  "Default__TcpNetDriver": {
+    "addr": "0x92acc00",
+    "ConnectionTimeout(+0x50)": 60.0,
+    "InitialConnectTimeout(+0x54)": 60.0,
+    "KeepAliveTime(+0x58)": 0.20000000298023224,
+    "RelevantTimeout(+0x5C)": 5.0,
+    "SpawnPrioritySeconds(+0x60)": 1.0,
+    "ServerTravelPause(+0x64)": 4.0,
+    "MaxClientRate(+0x68)": 10000,
+    "MaxInternetClientRate(+0x6C)": 7000,
+    "NetServerMaxTickRate(+0x70)": 30,
+    "bClampListenServerTickRate(+0x74)": "0x0",
+    "NetConnectionClassName(+0x120)": "IpDrv.TcpipConnection"
+  },
+  "OnlineSubsystemDemonware": {
+    "addr": "0x1e0a5b00",
+    "ProfileDataFilename(+0x22C)": "transprofile"
+  },
+  "Default__TnProfileSettings": {
+    "addr": "0x1cb4f5e0",
+    "CharacterCustomizationFilename(+0xA4)": "CustomChar",
+    "AchievementMappings_num(+0x9C)": 3,
+    "CampaignMapOrder_num(+0xB8)": 13,
+    "EnableDevelopmentStore(+0xC0)": "0x0"
+  },
+  "OSS_strings": {
+    "+0x174": "0 1,0 2,0",
+    "+0x188": "TransGame.TnDemonwarePresence",
+    "+0x22C": "transprofile",
+    "+0x254": "TRANSFORMERS: Fall of Cybertron"
+  },
+  "Actor_NetProps": {
+    "NetUpdateFrequency": {
+      "off": "0x94",
+      "Actor": 100.0,
+      "Pawn": 100.0,
+      "TnPawn": 100.0,
+      "TnPlayerPawn": 100.0
+    },
+    "NetPriority": {
+      "off": "0x98",
+      "Actor": 1.0,
+      "Pawn": 2.0,
+      "TnPawn": 2.0,
+      "TnPlayerPawn": 2.0
+    },
+    "bAlwaysRelevant": {
+      "off": "0x88",
+      "Actor": 0.0,
+      "Pawn": 646401032192.0,
+      "TnPawn": 646808010752.0,
+      "TnPlayerPawn": 646808010752.0
+    },
+    "bReplicateMovement": {
+      "off": "0x84",
+      "Actor": 0.0,
+      "Pawn": 0.0,
+      "TnPawn": 0.0,
+      "TnPlayerPawn": 0.0
+    }
+  },
+  "keyset_and_teletraan_objects": [
+    "Default__DemonwareKeyArchiveKeySet",
+    "Default__DemonwareProfileKeySet",
+    "Default__TnChallengesKeySet",
+    "Default__TnGameStatsKeySet",
+    "Default__TnLoadCustomCharactersStatusMessageBox",
+    "Default__TnLoadProfileStatusMessageBox",
+    "Default__TnStoreRatingsKeySet",
+    "Default__TnStoreUnlockHelper",
+    "Default__TnXpKeySet",
+    "DemonwareKeyArchiveKeySet",
+    "DemonwareProfileKeySet",
+    "KeySets",
+    "StoreRatingsKeySet",
+    "StoreUnlockEntries",
+    "StoreUnlockEntry",
+    "TnChallengesKeySet",
+    "TnGameStatsKeySet",
+    "TnLoadCustomCharactersStatusMessageBox",
+    "TnLoadProfileStatusMessageBox",
+    "TnStoreRatingsKeySet",
+    "TnStoreUnlockHelper",
+    "TnXpKeySet"
+  ],
+  "props_TDwNetDriver": [
+    {
+      "off": 328,
+      "off_hex": "0x148",
+      "name": "AllowPlayerPortUnreach",
+      "type": "Bool",
+      "default_u32": "0x0"
+    }
+  ],
+  "props_TcpNetDriver": [
+    {
+      "off": 328,
+      "off_hex": "0x148",
+      "name": "AllowPlayerPortUnreach",
+      "type": "Bool",
+      "default_u32": "0x0"
+    }
+  ],
+  "props_OnlineSubsystemDemonware": [
+    {
+      "off": 320,
+      "off_hex": "0x140",
+      "name": "VfTable_IIDemonwareAsyncTaskCollection",
+      "type": "Struct"
+    },
+    {
+      "off": 336,
+      "off_hex": "0x150",
+      "name": "__IOnlineStatsInterfaceVTable",
+      "type": "Struct"
+    },
+    {
+      "off": 340,
+      "off_hex": "0x154",
+      "name": "__IOnlineStatsInterfaceExVTable",
+      "type": "Struct"
+    },
+    {
+      "off": 344,
+      "off_hex": "0x158",
+      "name": "__IOnlineSystemInterfaceVTable",
+      "type": "Struct"
+    },
+    {
+      "off": 356,
+      "off_hex": "0x164",
+      "name": "__IIDemonwareAsyncTaskCollectionVTable",
+      "type": "Struct"
+    },
+    {
+      "off": 364,
+      "off_hex": "0x16C",
+      "name": "__IOnlineSteamInterfaceVTable",
+      "type": "Struct"
+    },
+    {
+      "off": 384,
+      "off_hex": "0x180",
+      "name": "SetOnlineStatusRetriggerTime",
+      "type": "Float",
+      "default": 0.0
+    },
+    {
+      "off": 388,
+      "off_hex": "0x184",
+      "name": "SetOnlineStatusRetriggerTimeRemaining",
+      "type": "Float",
+      "default": 0.0
+    },
+    {
+      "off": 432,
+      "off_hex": "0x1B0",
+      "name": "ReadProfileSettingsBeginDelegates",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 444,
+      "off_hex": "0x1BC",
+      "name": "ReadProfileSettingsCompleteDelegates",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 456,
+      "off_hex": "0x1C8",
+      "name": "WriteProfileSettingsCompleteDelegates",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 468,
+      "off_hex": "0x1D4",
+      "name": "UnlockAchievementCompleteDelegates",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 540,
+      "off_hex": "0x21C",
+      "name": "QOSProbeCompleteDelegates",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 552,
+      "off_hex": "0x228",
+      "name": "CachedProfile",
+      "type": "Object"
+    },
+    {
+      "off": 556,
+      "off_hex": "0x22C",
+      "name": "ProfileDataFilename",
+      "type": "Str"
+    },
+    {
+      "off": 576,
+      "off_hex": "0x240",
+      "name": "QOSProber",
+      "type": "Struct"
+    },
+    {
+      "off": 580,
+      "off_hex": "0x244",
+      "name": "QOSMan",
+      "type": "Struct"
+    },
+    {
+      "off": 584,
+      "off_hex": "0x248",
+      "name": "QOSListen",
+      "type": "Struct"
+    },
+    {
+      "off": 592,
+      "off_hex": "0x250",
+      "name": "LANDiscoveryServer",
+      "type": "Struct"
+    },
+    {
+      "off": 608,
+      "off_hex": "0x260",
+      "name": "KeyboardResultsString",
+      "type": "Str"
+    },
+    {
+      "off": 620,
+      "off_hex": "0x26C",
+      "name": "bWasKeyboardInputCanceled",
+      "type": "Byte",
+      "default": 0
+    },
+    {
+      "off": 624,
+      "off_hex": "0x270",
+      "name": "UnsupportedUnicodeCharacters",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 636,
+      "off_hex": "0x27C",
+      "name": "UnsupportedCharacterReplacementCode",
+      "type": "Int",
+      "default": 0
+    },
+    {
+      "off": 640,
+      "off_hex": "0x280",
+      "name": "bNeedsKeyboardTicking",
+      "type": "Bool",
+      "default_u32": "0x0"
+    },
+    {
+      "off": 644,
+      "off_hex": "0x284",
+      "name": "KeyboardInputDelegates",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 676,
+      "off_hex": "0x2A4",
+      "name": "DefaultStatus",
+      "type": "Str"
+    },
+    {
+      "off": 716,
+      "off_hex": "0x2CC",
+      "name": "ConnectionStatusChangeDelegates",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 752,
+      "off_hex": "0x2F0",
+      "name": "ControllerChangeDelegateStatus",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 764,
+      "off_hex": "0x2FC",
+      "name": "LinkStatusDelegates",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 776,
+      "off_hex": "0x308",
+      "name": "ConnectionPresenceTimeInterval",
+      "type": "Float",
+      "default": 1.0
+    },
+    {
+      "off": 780,
+      "off_hex": "0x30C",
+      "name": "ConnectionPresenceElapsedTime",
+      "type": "Float",
+      "default": 0.0
+    },
+    {
+      "off": 940,
+      "off_hex": "0x3AC",
+      "name": "StatsReaderWriter",
+      "type": "Object"
+    },
+    {
+      "off": 948,
+      "off_hex": "0x3B4",
+      "name": "KeyReaderWriter",
+      "type": "Object"
+    },
+    {
+      "off": 952,
+      "off_hex": "0x3B8",
+      "name": "GlobalCounterReaderWriter",
+      "type": "Object"
+    },
+    {
+      "off": 992,
+      "off_hex": "0x3E0",
+      "name": "DeferProfileWriteUserNum",
+      "type": "Byte",
+      "default": 0
+    },
+    {
+      "off": 996,
+      "off_hex": "0x3E4",
+      "name": "DeferProfileWriteProfileSettings",
+      "type": "Object"
+    },
+    {
+      "off": 1016,
+      "off_hex": "0x3F8",
+      "name": "__OnReadProductKeyAccountNamesComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1144,
+      "off_hex": "0x478",
+      "name": "__OnLoginStatusChange__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1160,
+      "off_hex": "0x488",
+      "name": "__OnReadProfileSettingsBegin__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1176,
+      "off_hex": "0x498",
+      "name": "__OnReadProfileSettingsComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1192,
+      "off_hex": "0x4A8",
+      "name": "__OnWriteProfileSettingsComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1272,
+      "off_hex": "0x4F8",
+      "name": "__OnQOSProbeComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1336,
+      "off_hex": "0x538",
+      "name": "__OnKeyboardInputComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1368,
+      "off_hex": "0x558",
+      "name": "__OnReadOnlineStatsComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1384,
+      "off_hex": "0x568",
+      "name": "__OnFlushOnlineStatsComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1400,
+      "off_hex": "0x578",
+      "name": "__ReadGlobalCountersCompleteDelegate__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1416,
+      "off_hex": "0x588",
+      "name": "__ReadKeyArchiveCompleteDelegate__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1448,
+      "off_hex": "0x5A8",
+      "name": "__OnRegisterHostStatGuidComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1464,
+      "off_hex": "0x5B8",
+      "name": "__OnLinkStatusChange__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1512,
+      "off_hex": "0x5E8",
+      "name": "__OnConnectionStatusChange__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1528,
+      "off_hex": "0x5F8",
+      "name": "__OnFileIOComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1560,
+      "off_hex": "0x618",
+      "name": "__OnCheckConnectionStatusComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1640,
+      "off_hex": "0x668",
+      "name": "__OnUnlockAchievementComplete__Delegate",
+      "type": "Delegate"
+    },
+    {
+      "off": 1672,
+      "off_hex": "0x688",
+      "name": "__OnProfileDataChanged__Delegate",
+      "type": "Delegate"
+    }
+  ],
+  "props_TnPlayerReplicationInfo": [
+    {
+      "off": 592,
+      "off_hex": "0x250",
+      "name": "GameStats",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 604,
+      "off_hex": "0x25C",
+      "name": "_CacheGameStatsFromMigration",
+      "type": "Bool",
+      "default_u32": "0x0"
+    },
+    {
+      "off": 608,
+      "off_hex": "0x260",
+      "name": "PostMigrationGameStats",
+      "type": "Array",
+      "default_num": 0
+    },
+    {
+      "off": 624,
+      "off_hex": "0x270",
+      "name": "CharacterDataLoader",
+      "type": "Object"
+    },
+    {
+      "off": 640,
+      "off_hex": "0x280",
+      "name": "ReplicatedCharacterData",
+      "type": "Struct"
+    },
+    {
+      "off": 844,
+      "off_hex": "0x34C",
+      "name": "_SelectedCharacter",
+      "type": "Struct"
+    },
+    {
+      "off": 1044,
+      "off_hex": "0x414",
+      "name": "_CurrentCharacter",
+      "type": "Struct"
+    },
+    {
+      "off": 1220,
+      "off_hex": "0x4C4",
+      "name": "CharacterDataHelpers",
+      "type": "Object"
+    },
+    {
+      "off": 1224,
+      "off_hex": "0x4C8",
+      "name": "TimeToRespawn",
+      "type": "Int",
+      "default": 0
+    },
+    {
+      "off": 1240,
+      "off_hex": "0x4D8",
+      "name": "PlayerIconicCharacterName",
+      "type": "Str"
+    },
+    {
+      "off": 1272,
+      "off_hex": "0x4F8",
+      "name": "CurrentCharacterString",
+      "type": "Str"
+    },
+    {
+      "off": 1284,
+      "off_hex": "0x504",
+      "name": "SelectedCharacterString",
+      "type": "Str"
+    },
+    {
+      "off": 1320,
+      "off_hex": "0x528",
+      "name": "LastShotTime",
+      "type": "Float",
+      "default": 0.0
+    },
+    {
+      "off": 1324,
+      "off_hex": "0x52C",
+      "name": "LastHitTime",
+      "type": "Float",
+      "default": 0.0
+    },
+    {
+      "off": 1360,
+      "off_hex": "0x550",
+      "name": "_CleanSelectedCharacter",
+      "type": "Struct"
+    }
+  ],
+  "props_TnPlayerReplicationInfoSurvival": [
+    {
+      "off": 1636,
+      "off_hex": "0x664",
+      "name": "_ClaimedCharacterName",
+      "type": "Str"
+    }
+  ],
+  "props_TnGameReplicationInfoMultiplayer": [
+    {
+      "off": 0,
+      "off_hex": "0x0",
+      "name": "NetTrafficHistory",
+      "type": "Object"
+    },
+    {
+      "off": 800,
+      "off_hex": "0x320",
+      "name": "AttackingTeamIndex",
+      "type": "Int",
+      "default": -1
+    },
+    {
+      "off": 804,
+      "off_hex": "0x324",
+      "name": "LowObjectiveCountdownTickThreshold",
+      "type": "Int",
+      "default": 5
+    },
+    {
+      "off": 808,
+      "off_hex": "0x328",
+      "name": "LowObjectiveCountdownTickSound",
+      "type": "Object"
+    }
+  ],
+  "props_TnLoadProfileStatusMessageBox": [
+    {
+      "off": 284,
+      "off_hex": "0x11C",
+      "name": "MinDuration",
+      "type": "Float",
+      "default": 1.0
+    },
+    {
+      "off": 292,
+      "off_hex": "0x124",
+      "name": "_TimeRemaining",
+      "type": "Float",
+      "default": 0.0
+    }
+  ],
+  "props_TnCustomCharacterOptions": [
+    {
+      "off": 40,
+      "off_hex": "0x28",
+      "name": "CharacterOptionInfos",
+      "type": "Array",
+      "default_num": 11
+    },
+    {
+      "off": 64,
+      "off_hex": "0x40",
+      "name": "StoreOptionTypes",
+      "type": "Array",
+      "default_num": 4
+    }
+  ],
+  "PC_net_props": {
+    "+0x364 ServerStartGameplayTimeout": 80.0,
+    "+0x368 ServerStartGameplayRemainingTimeout": 0.0,
+    "+0x36C MaxResponseTime": 0.125,
+    "+0x3D4 CurrentTimeStamp": 0.0,
+    "+0x3D8 LastUpdateTime": 0.0,
+    "+0x3DC ServerTimeStamp": 0.0,
+    "+0x3E0 TimeMargin": 0.0,
+    "+0x3E4 ClientUpdateTime": 0.0,
+    "+0x3E8 MaxTimeMargin": 0.0,
+    "+0x3EC LastActiveTime": 0.0,
+    "+0x3F0 ClientCap": 0,
+    "+0x3F4 DynamicPingThreshold": 400.0,
+    "+0x3F8 LastPingUpdate": 0.0,
+    "+0x3FC LastSpeedHackLog": -100.0,
+    "+0x400 MaxAutonomousMoveDeltaTime": 0.037,
+    "+0x404 MaxAutonomousMoveIterations": 3,
+    "+0x458 ProgressTimeOut": 8.0,
+    "+0x530 LastBroadcastTime": 0.0,
+    "+0x5B0 LastSpectatorStateSynchTime": 0.0
+  },
+  "WorldInfo_physics_time": {
+    "+0x1E0 bEnableChanceOfPhysicsChunkOverride": "0xc",
+    "+0x1E0 bRunTimeStep": "0xc",
+    "+0x1E0 bSupportDoubleBufferedPhysics": "0xc",
+    "+0x1E0 bTimeStepEnabled": "0xc",
+    "+0x37C TimeDilation": 1.0,
+    "+0x380 TimeSeconds": 0.0,
+    "+0x384 RealTimeSeconds": 0.0,
+    "+0x388 AudioTimeSeconds": 0.0,
+    "+0x38C DeltaSeconds": 0.0,
+    "+0x3BC MultiFrameProfileScript": "0x0",
+    "+0x3BC bDebugStepExecution": "0x0",
+    "+0x410 StallZ": 1000000.0,
+    "+0x414 WorldGravityZ": 0.0,
+    "+0x418 DefaultGravityZ": -2940.0,
+    "+0x41C GlobalGravityZ": 0.0,
+    "+0x420 RBPhysicsGravityScaling": 1.0,
+    "+0x458 TimeStepSeconds": 0.033,
+    "+0x45C CameraTimeStepSeconds": 0.0,
+    "+0x508 MaxPhysicsDeltaTime": 0.33333,
+    "+0x51C ChanceOfPhysicsChunkOverride": 0.0
+  }
+}

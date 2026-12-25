@@ -1,0 +1,163 @@
+[
+  {
+    "label": "survival_60",
+    "map": "ESC_Ark_BASE_m?game=TransContent.TnSurvivalGame?listen",
+    "gobj": 201120,
+    "rb_deadband": {
+      "Default__Actor": 0.0,
+      "Default__KActor": 0.0,
+      "Default__Pawn": 0.0,
+      "Default__SVehicle": 0.0,
+      "Default__TnPawn": 0.0,
+      "Default__TnPlayerPawn": 0.0
+    },
+    "auto_move_dt": {
+      "Default__PlayerController": {
+        "max_auto_dt": 0.037,
+        "dyn_ns_on": true
+      },
+      "Default__TnPlayerController": {
+        "max_auto_dt": 0.037,
+        "dyn_ns_on": true
+      }
+    },
+    "saved_move": {
+      "inst_0x1a772760": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Default__TnSavedMove": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "live_pawn": null,
+    "net_drv": {
+      "TDwNetDriver_live": {
+        "max_cli": 0,
+        "max_inet": 0,
+        "tick": 0,
+        "tmo": 0.0
+      }
+    },
+    "world_info": {
+      "live": {
+        "max_phys_dt": 0.0,
+        "fixed": 458880,
+        "step": 0.0,
+        "sub": 352293
+      }
+    }
+  },
+  {
+    "label": "versus_60",
+    "map": "MP_Array_BASE_m?game=TransContent.TnVersusGame?listen",
+    "gobj": 200215,
+    "rb_deadband": {
+      "Default__Actor": 0.0,
+      "Default__KActor": 0.0,
+      "Default__Pawn": 0.0,
+      "Default__SVehicle": 0.0,
+      "Default__TnPawn": 0.0,
+      "Default__TnPlayerPawn": 0.0
+    },
+    "auto_move_dt": {
+      "Default__PlayerController": {
+        "max_auto_dt": 0.037,
+        "dyn_ns_on": true
+      },
+      "Default__TnPlayerController": {
+        "max_auto_dt": 0.037,
+        "dyn_ns_on": true
+      }
+    },
+    "saved_move": {
+      "inst_0x1b772760": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Default__TnSavedMove": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "live_pawn": null,
+    "net_drv": {
+      "TDwNetDriver_live": {
+        "max_cli": 0,
+        "max_inet": 0,
+        "tick": 0,
+        "tmo": 0.0
+      }
+    },
+    "world_info": {
+      "live": {
+        "max_phys_dt": 0.0,
+        "fixed": 458880,
+        "step": 0.0,
+        "sub": 352293
+      }
+    }
+  },
+  {
+    "label": "campaign_pawn_60",
+    "map": "ESC_Ark_BASE_m?listen",
+    "gobj": 68935,
+    "rb_deadband": {
+      "Default__Actor": 2.5,
+      "Default__KActor": 2.5,
+      "Default__Pawn": 2.5,
+      "Default__SVehicle": 2.5,
+      "Default__TnPawn": 2.5
+    },
+    "auto_move_dt": {
+      "Default__PlayerController": {
+        "max_auto_dt": 0.05,
+        "dyn_ns_on": false
+      }
+    },
+    "saved_move": {
+      "inst_0x1bab2760": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "live_pawn": null,
+    "net_drv": {
+      "TDwNetDriver_live": {
+        "max_cli": 1,
+        "max_inet": 458248868,
+        "tick": 6,
+        "tmo": 0.0
+      }
+    },
+    "world_info": {
+      "live": {
+        "max_phys_dt": 0.0,
+        "fixed": 458752,
+        "step": 0.0,
+        "sub": 352293
+      }
+    }
+  }
+]

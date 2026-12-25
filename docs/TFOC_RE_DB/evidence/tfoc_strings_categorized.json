@@ -1,0 +1,173 @@
+{
+  "ascii": {
+    "bd_storage": [
+      "bdStorage::getFile",
+      "bdStorage::getPublisherFile",
+      "bdStorage::listFilesByOwner",
+      "bdStorage::removeFile",
+      "bdStorage::uploadFile",
+      "bdStorage\\bdStorage.cpp"
+    ],
+    "bd_keyarchive": [
+      "bdKeyArchive::read",
+      "bdKeyArchive::write",
+      "bdKeyArchive\\bdKeyArchive.cpp"
+    ],
+    "bd_stats": [
+      ".?AVbdStatsInfo@@",
+      "bdStats::readStatsByEntityID",
+      "bdStats::readStatsByPivot",
+      "bdStats::readStatsByRank",
+      "bdStats::writeStats",
+      "bdStatsInfo::deserialize",
+      "bdStats\\bdStats.cpp",
+      "bdStats\\bdStatsInfo.cpp"
+    ],
+    "bd_counter": [
+      ".?AVbdCounterValue@@",
+      "bdCounter::getCounterTotals",
+      "bdCounter::incrementCounters",
+      "bdCounter\\bdCounter.cpp"
+    ],
+    "bd_mm": [
+      ".?AVbdMatchMakingInfo@@",
+      "bdMatchMaking::createSession",
+      "bdMatchMaking::deleteSession",
+      "bdMatchMaking::findSessionFromID",
+      "bdMatchMaking::findSessions",
+      "bdMatchMaking::getPerformanceValues",
+      "bdMatchMaking::inviteToSession",
+      "bdMatchMaking::startNotifyTask",
+      "bdMatchMaking::submitPerformance",
+      "bdMatchMakingInfo::deserialize",
+      "bdMatchMakingInfo::getHostAddrAsCommonAddr",
+      "bdMatchMaking\\bdMatchMaking.cpp",
+      "bdMatchMaking\\bdMatchMakingInfo.cpp",
+      "bdMatchMaking\\bdPerformanceValue.cpp",
+      "bdMatchMaking\\bdSessionInvite.cpp"
+    ],
+    "bd_qos": [
+      ".?AVbdQoSProbe@@",
+      ".?AVbdQoSProbeListener@@",
+      "bdHashMap<unsigned int,struct bdQoSProbe::bdQoSProbeEntryWrapper,class bdHashingClass>::createM",
+      "bdQoSProbe::acceptPacket",
+      "bdQoSProbe::cancelProbes",
+      "bdQoSProbe::handleReply",
+      "bdQoSProbe::handleRequest",
+      "bdQoSProbe::init",
+      "bdQoSProbe::listen",
+      "bdQoSProbe::onNATAddrDiscovery",
+      "bdQoSProbe::onNATAddrDiscoveryFailed",
+      "bdQoSProbe::probe",
+      "bdQoSProbe::pump",
+      "bdQoSReplyPacket::deserialize",
+      "bdQoSReplyPacket::setData",
+      "bdQoS\\bdPacket\\bdQoSReplyPacket.cpp",
+      "bdQoS\\bdQoSProbe.cpp",
+      "monAddr>,class bdArray<struct bdQoSProbe::bdQoSProbeEntryWrapper>,class bdHashingClass>::create"
+    ],
+    "bd_group": [
+      "bdGroup::setGroups",
+      "bdGroup\\bdGroup.cpp"
+    ],
+    "bd_msg": [
+      "bdMessaging::createChatChannel",
+      "bdMessaging::getNotifications",
+      "bdMessaging::sendToChannel",
+      "bdMessaging::subscribeToChannel",
+      "bdMessaging::unsubscribeFromChannel",
+      "bdMessaging::whisperToChannelMember",
+      "bdMessaging\\bdMessaging.cpp"
+    ],
+    "bd_title": [
+      "bdTitleUtilities::getServerTime",
+      "bdTitleUtilities::recordEvent",
+      "bdTitleUtilities::recordEvent is deprecated and will be removed, use bdEvent",
+      "bdTitleUtilities::recordEventBin",
+      "bdTitleUtilities::recordEventBin is deprecated and will be removed, use bdEv",
+      "bdTitleUtilities\\bdTitleUtilities.cpp"
+    ],
+    "entitlement": [],
+    "customchar": [
+      "AttemptRestoreCustomCharacterComplete",
+      "CheckCustomCharacterDataLoaded",
+      "CustomCharacterReadComplete",
+      "CustomCharsDeleteDone",
+      "EraseCopiedCustomChars",
+      "GetCustomCharacters",
+      "TnCustomCharacterOptions",
+      "TnLoadCustomCharactersStatusMessageBox"
+    ],
+    "unlock": [
+      "ClientUnlockAchievement",
+      "ClientUnlockAllAchievements",
+      "ClientUnlockAvatarAsset",
+      "DXP_AddNewlyUnlockedOptions",
+      "DXP_GetUnlockStatus",
+      "DXP_UnlockPrimeMode",
+      "DebugUnlockAchievement",
+      "DebugUnlockAllAchievements",
+      "DebugUnlockAllLevels",
+      "DebugUnlockChallenge",
+      "DebugUnlockCharacter",
+      "GetAudioLogUnlockStatus",
+      "GetAudioLogsUnlocked",
+      "GetBlueprintsUnlockStatus",
+      "GetBlueprintsUnlocked",
+      "GetCharacterSlotUnlockLevels",
+      "GlobalUnlock",
+      "IsNewlyUnlockedOption",
+      "NonPurchasedItemIsUnlocked",
+      "OnUnlockAchievementComplete",
+      "OptionIsUnlockedByDefault",
+      "SeqAct_TnUnlockAchievement",
+      "SeqAct_TnUnlockAvatar",
+      "TnSeqAct_UnlockAchievementInVolume",
+      "TnSeqAct_UnlockBlueprint",
+      "TnSkillUnlockAbility",
+      "TnSkillUnlockWeapon",
+      "TnStoreUnlockHelper",
+      "UnlockAllLevels",
+      "UnlockPrimeMode",
+      "UnlockStore",
+      "footUnlockGain",
+      "nameUnlock"
+    ],
+    "demonware_url": [
+      "stun.au.demonware.net",
+      "stun.eu.demonware.net",
+      "stun.jp.demonware.net",
+      "stun.us.demonware.net"
+    ]
+  },
+  "wide": {
+    "teletraan": [],
+    "communicating": [],
+    "dlc": [
+      "$Engine.Errors.CorruptDLCMessage",
+      "$Engine.Errors.CorruptDLCTitle",
+      "$UIText.MessagePrompts.DLCContentRemovedTitle",
+      "..\\DLC\\",
+      "DLCContentRemovedMessage",
+      "DLCPack",
+      "K/../DLC/",
+      "Text.MessagePrompts.ResetDLCCharacterParts",
+      "_global.NotifyDLCContentChanged",
+      "ne.PackagesToFullyLoadForDLC",
+      "ssagePrompts.InitializingDLC"
+    ],
+    "unlock": [
+      "God mode off (Unlocked)",
+      "OnUnlockAchievementComplete",
+      "TnStoreUnlockHelper"
+    ],
+    "fps": [
+      "MinDesiredFrameRate",
+      "QTnDeathTypeLowFramerate"
+    ],
+    "net": [
+      "Netspeed"
+    ],
+    "transprofile": []
+  }
+}

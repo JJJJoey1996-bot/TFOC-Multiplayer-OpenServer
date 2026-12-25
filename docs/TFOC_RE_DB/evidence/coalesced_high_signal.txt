@@ -1,0 +1,510 @@
+
+==================== INI: ENGINE / FPS / NETCODE / MEMORY / INPUT ====================
+--- PC-TransCamera.ini (1 hits) ---
+  [AnimatedFovCameraBehavior TnFovCameraBehavior] DefaultFOV=(FOV=75,SmoothTime=0.4)
+--- PC-TransEngine.ini (47 hits) ---
+  [Engine.Engine] TimeBetweenPurgingPendingKillObjects=60
+  [Engine.Engine] bUseTextureStreaming=True
+  [Engine.Engine] bUseBackgroundLevelStreaming=True
+  [Engine.Engine] ShadowFadeResolution=32
+  [Engine.Engine] PreShadowFadeResolution=16
+  [Engine.Engine] ShadowFadeExponent=.5
+  [Engine.Engine] bDisablePhysXHardwareSupport=True
+  [Engine.GameEngine] bSmoothFrameRate=TRUE
+  [Engine.GameEngine] MinSmoothedFrameRate=15
+  [Engine.GameEngine] MaxSmoothedFrameRate=30
+  [Core.System] MaxObjectsNotConsideredByGC=200000
+  [Core.System] SizeOfPermanentObjectPool=3697664
+  [Engine.Client] MinDesiredFrameRate=35.000000
+  [Engine.Player] ConfiguredInternetSpeed=10000
+  [Engine.Player] ConfiguredLanSpeed=20000
+  [Engine.NetDriver] AllowPeerConnections=True
+  [Engine.NetDriver] AllowPeerVoice=True
+  [IpDrv.TcpNetDriver] ConnectionTimeout=60
+  [IpDrv.TcpNetDriver] InitialConnectTimeout=60
+  [IpDrv.TcpNetDriver] KeepAliveTime=0.2
+  [IpDrv.TcpNetDriver] MaxClientRate=10000
+  [IpDrv.TcpNetDriver] MaxInternetClientRate=7000
+  [IpDrv.TcpNetDriver] RelevantTimeout=5.0
+  [IpDrv.TcpNetDriver] NetServerMaxTickRate=30
+  [IpDrv.TcpNetDriver] AllowPeerConnections=False
+  [TextureStreaming] PoolSize=200
+  [TextureStreaming] ReleasePoolSize=200
+  [TextureStreaming] ExtendedPoolSize=0
+  [SystemSettings] MotionBlur=True
+  [SystemSettings] OneFrameThreadLag=True
+  [SystemSettings] UseVsync=False
+  [SystemSettings] MinShadowResolution=8
+  [SystemSettingsEditor] MotionBlur=True
+  [SystemSettingsEditor] OneFrameThreadLag=True
+  [SystemSettingsEditor] UseVsync=False
+  [SystemSettingsEditor] MinShadowResolution=8
+  [IpDrv.TDwNetDriver] ConnectionTimeout=8
+  [IpDrv.TDwNetDriver] InitialConnectTimeout=50
+  [IpDrv.TDwNetDriver] KeepAliveTime=0.2
+  [IpDrv.TDwNetDriver] MaxClientRate=10000
+  [IpDrv.TDwNetDriver] MaxInternetClientRate=7000
+  [IpDrv.TDwNetDriver] RelevantTimeout=5.0
+  [IpDrv.TDwNetDriver] NetServerMaxTickRate=30
+  [Engine.PCSettingManager] LowTexturePoolSize=250;
+  [Engine.PCSettingManager] MediumTexturePoolSize=300;
+  [Engine.PCSettingManager] HighTexturePoolSize=400;
+  [Engine.PCSettingManager] ExtraTexturePoolSize=500;
+--- PC-TransGame.ini (7 hits) ---
+  [Engine.GameInfo] MaxDynamicBandwidth=7000
+  [Engine.GameInfo] MinDynamicBandwidth=4000
+  [Engine.PlayerController] bDynamicNetSpeed=true
+  [Engine.WorldInfo] bSupportDoubleBufferedPhysics=false
+  [TransContent.TnPlayerControllerMultiplayer] GameCountdownPostProcess=(PersistentThroughResets=true,ActiveTime=6,RampInTime=0.1,RampOutTime=3,Settings=(bEnableMotionBlur=false, bEnableBloom=true, Bloom_Threshold=1, Bloom_Scale=5, bEnableDOF=true, DOF_BlurKernelSize=26, DOF_BlurBloomKernelSize=26, DOF_MaxNearBlurAmount=0.5, DOF_MaxFarBlurAmount=1, DOF_FocusDistance=500, DOF_FocusNearFalloff=400, DOF_FocusFarFalloff=400))
+  [TransGame.TnLookScales] LookRightScale=280.000000
+  [TransGame.TnLookScales] LookUpScale=-230.000000
+--- PC-TransInput.ini (12 hits) ---
+  [Engine.PlayerInput] LookRightScale=300
+  [Engine.PlayerInput] LookUpScale=-250
+  [Engine.PlayerInput] bEnableMouseSmoothing=true
+  [HM_Engine.HmPlayerInput] DeadZone=0.25
+  [TransGame.TnPlayerInput] PadBindings=(Name="XboxTypeS_LeftX",Command="MoveBind1 | MoveBind0 | Axis aStrafe Speed=1.0 DeadZone=0")
+  [TransGame.TnPlayerInput] PadBindings=(Name="XboxTypeS_LeftY",Command="PullLever | PullObject | Axis aBaseY Speed=1.0 DeadZone=0")
+  [TransGame.TnPlayerInput] PadBindings=(Name="XboxTypeS_RightX",Command="Axis aTurn Speed=1.0 DeadZone=0")
+  [TransGame.TnPlayerInput] PadBindings=(Name="XboxTypeS_RightY",Command="Axis aLookup Speed=1.0 DeadZone=0")
+  [SwapSticksControlScheme TnDataProvider_ControlScheme] PadBindings=(Name="XboxTypeS_LeftX",OldCommand="Axis aStrafe Speed=1.0 DeadZone=0",NewCommand="Axis aTurn Speed=1.0 DeadZone=0")
+  [SwapSticksControlScheme TnDataProvider_ControlScheme] PadBindings=(Name="XboxTypeS_LeftY",OldCommand="Axis aBaseY Speed=1.0 DeadZone=0",NewCommand="Axis aLookup Speed=-1.0 DeadZone=0")
+  [SwapSticksControlScheme TnDataProvider_ControlScheme] PadBindings=(Name="XboxTypeS_RightX",OldCommand="Axis aTurn Speed=1.0 DeadZone=0",NewCommand="Axis aStrafe Speed=1.0 DeadZone=0")
+  [SwapSticksControlScheme TnDataProvider_ControlScheme] PadBindings=(Name="XboxTypeS_RightY",OldCommand="Axis aLookup Speed=1.0 DeadZone=0",NewCommand="Axis aBaseY Speed=-1.0 DeadZone=0")
+--- PC-TransUI.ini (1 hits) ---
+  [Engine.UIInteraction] UIJoystickDeadZone=0.96
+--- TransCamera.ini (1 hits) ---
+  [AnimatedFovCameraBehavior TnFovCameraBehavior] DefaultFOV=(FOV=75,SmoothTime=0.4)
+--- TransEngineUnitTesting.ini (47 hits) ---
+  [Engine.Engine] TimeBetweenPurgingPendingKillObjects=60
+  [Engine.Engine] bUseTextureStreaming=True
+  [Engine.Engine] bUseBackgroundLevelStreaming=True
+  [Engine.Engine] ShadowFadeResolution=32
+  [Engine.Engine] PreShadowFadeResolution=16
+  [Engine.Engine] ShadowFadeExponent=.5
+  [Engine.Engine] bDisablePhysXHardwareSupport=True
+  [Engine.GameEngine] bSmoothFrameRate=TRUE
+  [Engine.GameEngine] MinSmoothedFrameRate=15
+  [Engine.GameEngine] MaxSmoothedFrameRate=30
+  [Core.System] MaxObjectsNotConsideredByGC=200000
+  [Core.System] SizeOfPermanentObjectPool=3697664
+  [Engine.Client] MinDesiredFrameRate=35.000000
+  [Engine.Player] ConfiguredInternetSpeed=10000
+  [Engine.Player] ConfiguredLanSpeed=20000
+  [Engine.NetDriver] AllowPeerConnections=True
+  [Engine.NetDriver] AllowPeerVoice=True
+  [IpDrv.TcpNetDriver] ConnectionTimeout=8
+  [IpDrv.TcpNetDriver] InitialConnectTimeout=60
+  [IpDrv.TcpNetDriver] KeepAliveTime=0.2
+  [IpDrv.TcpNetDriver] MaxClientRate=10000
+  [IpDrv.TcpNetDriver] MaxInternetClientRate=7000
+  [IpDrv.TcpNetDriver] RelevantTimeout=5.0
+  [IpDrv.TcpNetDriver] NetServerMaxTickRate=30
+  [IpDrv.TcpNetDriver] AllowPeerConnections=False
+  [TextureStreaming] PoolSize=300
+  [TextureStreaming] ReleasePoolSize=300
+  [TextureStreaming] ExtendedPoolSize=0
+  [SystemSettings] MotionBlur=True
+  [SystemSettings] OneFrameThreadLag=True
+  [SystemSettings] UseVsync=False
+  [SystemSettings] MinShadowResolution=8
+  [SystemSettingsEditor] MotionBlur=True
+  [SystemSettingsEditor] OneFrameThreadLag=True
+  [SystemSettingsEditor] UseVsync=False
+  [SystemSettingsEditor] MinShadowResolution=8
+  [IpDrv.TDwNetDriver] ConnectionTimeout=8
+  [IpDrv.TDwNetDriver] InitialConnectTimeout=50
+  [IpDrv.TDwNetDriver] KeepAliveTime=0.2
+  [IpDrv.TDwNetDriver] MaxClientRate=10000
+  [IpDrv.TDwNetDriver] MaxInternetClientRate=7000
+  [IpDrv.TDwNetDriver] RelevantTimeout=5.0
+  [IpDrv.TDwNetDriver] NetServerMaxTickRate=30
+  [Engine.PCSettingManager] LowTexturePoolSize=250;
+  [Engine.PCSettingManager] MediumTexturePoolSize=300;
+  [Engine.PCSettingManager] HighTexturePoolSize=400;
+  [Engine.PCSettingManager] ExtraTexturePoolSize=500;
+--- TransWeapons.ini (2 hits) ---
+  [TransGame.TnDamageType] PostProcessModification=(Settings=(bEnableBloom=false,bEnableDOF=false,bEnableMotionBlur=false))
+  [TestTransGame.MockTnDamageTypeWithDistanceToGib] PostProcessModification=(ActiveTime=3,RampInTime=0.2,RampOutTime=0.5,Settings=(bEnableMotionBlur=true, MotionBlur_MaxVelocity=0.5, MotionBlur_Amount=5, MotionBlur_Technique=MBT_CameraAndObjectMotion, bEnableBloom=true, Bloom_Threshold=1, Bloom_Scale=5, bEnableDOF=true, DOF_BlurKernelSize=26, DOF_BlurBloomKernelSize=26, DOF_MaxNearBlurAmount=0.5, DOF_MaxFarBlurAmount=1, DOF_FocusDistance=500, DOF_FocusNearFalloff=400, DOF_FocusFarFalloff=400))
+
+==================== INI: DEMONWARE / TELETRAAN / SAVE / NETDRIVER / DLC ====================
+--- PC-TransEngine.ini (47 hits) ---
+  [Engine.Engine] NetworkDevice=IpDrv.TDwNetDriver
+  [Engine.Engine] GameEngine=Engine.GameEngine
+  [Engine.Engine] DefaultOnlineSubsystemName=OnlineSubsystemDemonware.OnlineSubsystemDemonware
+  [IpDrv.TcpNetDriver] ConnectionTimeout=60
+  [IpDrv.TcpNetDriver] InitialConnectTimeout=60
+  [IpDrv.TcpNetDriver] AckTimeout=1.0
+  [IpDrv.TcpNetDriver] RelevantTimeout=5.0
+  [IpDrv.TcpNetDriver] SpawnPrioritySeconds=1.0
+  [IpDrv.TcpNetDriver] ServerTravelPause=4.0
+  [IpDrv.UdpBeacon] BeaconTimeout=5.0
+  [Editor.EditorEngine] EditPackages=Demonware
+  [Editor.EditorEngine] EditPackages=OnlineSubsystemLive
+  [Editor.EditorEngine] EditPackages=OnlineSubsystemDemonware
+  [DevOptions.Shaders] bPromptToRetryFailedShaderCompiles=false
+  [IpDrv.OnlineGameInterfaceImpl] LanQueryTimeout=2.0
+  [Engine.OnlineSubsystem] NamedInterfaceDefs=(InterfaceName=PlaylistManager,InterfaceClassName="TransGame.TnOnlinePlaylistManager")
+  [LiveSock] bUseSecureConnections=false
+  [IpDrv.ReservationBeacon] ConnectionTypeName=Demonware.ReservationBeaconConnectionDemonware
+  [IpDrv.ReservationBeacon] ReservationRequestTimeoutRange=(Min=15,Max=20)
+  [IpDrv.ReservationBeacon] HostReceiveHeartbeatTimeoutTraveling=50
+  [IpDrv.ReservationBeacon] HostReceiveHeartbeatTimeoutConnected=10
+  [IpDrv.ReservationBeacon] ClientReceiveHeartbeatTimeoutTraveling=50
+  [IpDrv.ReservationBeacon] ClientReceiveHeartbeatTimeoutConnected=10
+  [IpDrv.TDwNetDriver] ConnectionTimeout=8
+  [IpDrv.TDwNetDriver] InitialConnectTimeout=50
+  [IpDrv.TDwNetDriver] AckTimeout=1.0
+  [IpDrv.TDwNetDriver] RelevantTimeout=5.0
+  [IpDrv.TDwNetDriver] SpawnPrioritySeconds=1.0
+  [IpDrv.TDwNetDriver] ServerTravelPause=4.0
+  [IpDrv.TDwNetDriver] StunServerUS=stun.us.demonware.net
+  [IpDrv.TDwNetDriver] StunServerEU=stun.eu.demonware.net
+  [IpDrv.TDwNetDriver] StunServerJP=stun.jp.demonware.net
+  [IpDrv.TDwNetDriver] StunServerAU=stun.au.demonware.net
+  [OnlineSubsystemDemonware.OnlineSubsystemDemonware] ProfileDataFilename=transprofile
+  [OnlineSubsystemDemonware.OnlineSubsystemDemonware] PresenceClassName=TransGame.TnDemonwarePresence
+  [OnlineSubsystemDemonware.DemonwareAccountService] AuthAddressStringDev=wfc2-pc-auth.dev.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] AuthAddressStringCert=wfc2-pc-auth.dev.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] AuthAddressStringLive=wfc2-pc-auth.prod.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] LSGAddressStringDev=wfc2-pc-lobby.dev.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] LSGAddressStringCert=wfc2-pc-lobby.dev.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] LSGAddressStringLive=wfc2-pc-lobby.prod.demonware.net
+  [Engine.OnlinePresenceTable] PresenceSection=DemonwareRichPresence
+  [Demonware.DemonwareLobbyService] CheckConnectionStatusTimeout=8
+  [HM_Engine.HmStatisticsUploader] Timeout=20
+  [HM_Engine.HmStatisticsPublisherHttp] PostUrl=http://hmstelemetry.activision.com/Statistics/PostStatistics.aspx
+  [CrashReport] CrashQueryURL=http://hmstelemetry/Crash/CrashRequestQuery.aspx?StackTraceCRC=%u
+  [TransGame.TnOnlineStatusMessageBox] SecondaryLoginTimeout=30.0
+--- PC-TransGame.ini (52 hits) ---
+  [Engine.GameInfo] MaxTimeMargin=+0.0
+  [Engine.GameInfo] TimeMarginSlack=+1.35
+  [Engine.GameInfo] MinTimeMargin=-1.0
+  [Engine.GameInfo] ArbitrationHandshakeTimeout=3
+  [Engine.PlayerController] DynamicPingThreshold=+400.0
+  [Engine.PlayerController] ServerStartGameplayTimeout=80.0
+  [Engine.PlayerController] MaxAutonomousMoveDeltaTime=0.037
+  [Engine.PlayerController] MaxAutonomousMoveIterations=3
+  [TransContent.TnFrontEndGame] InviteLoginTimeout=15
+  [TransGame.TnLobbyGameBase] AutomatedTestingPlaylistId=101
+  [TransGame.TnPlayerController] RightTriggerHoldTimeout=0.5
+  [TransGame.TnFineAimManager] _TargetSnapTimeout=1.0
+  [TransGame.TnDataStore_MenuItems] ElementProviderTypes=(ProviderTag="Playlists",ProviderClassName="TransGame.TnDataProvider_OnlinePlaylist")
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=AssaultRifle)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=HeavyPistol)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=IonBlaster)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=Shotgun)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=BurstRifle)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=SniperRifle)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=Bazooka)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=ChainBeam)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=SawBlade)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=ShockwaveGun)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=RetroBlaster)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=RetroScopedPistol)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=RetroTorqueRifle)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=HomingRocket)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=HeavyMG)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=GrenadeLauncher)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=DrainGun)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=SysCorruptor)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=ClusterCannon)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=AoESlow)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=MinePooperStreak)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=SpawnDrone)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=OrbitalReconStreak)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=RollerSphereGravityAura)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=Barrier)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=FastAbilityCooldownStreak)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=SpawnAmmoCrate)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=HealthRegenStreak)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=StoreHealth)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=StoreAmmo)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=StoreAbilitiesCost)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=StoreWeaponsCost)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=DecreaseHealthRegenDelay)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=IncreaseBaseHealth)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=ResourceRefillRate)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=GroundSpeedStore)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=DamageInVehForm)
+  [TransGame.TnStoreUnlockHelper] StoreUnlockEntries=(Key=,UnlockItemUniqueId=DecreaseVehDamage)
+  [TransGame.TnProfileSettings] EnableDevelopmentStore=false
+--- PC-TransInput.ini (1 hits) ---
+  [TransGame.TnGrimlockInputOverrideModule] _MeleeHoldTimeout=0.4
+--- TransCustomization.ini (556 hits) ---
+  [Soldier TnDataProvider_Specialty] CustomCharacterChassis=CustomSoldier
+  [Leader TnDataProvider_Specialty] CustomCharacterChassis=CustomLeader
+  [Scientist TnDataProvider_Specialty] CustomCharacterChassis=CustomScientist
+  [Scout TnDataProvider_Specialty] CustomCharacterChassis=CustomCar
+  [ScoutArmorSet7 TnDataProvider_ArmorSet] LockedForDLC=true
+  [ScoutArmorSet7 TnDataProvider_ArmorSet] HiddenForDLC=false
+  [ScoutArmorSet7 TnDataProvider_ArmorSet] DLCCategory=0x00000050
+  [ScoutArmorSet7 TnDataProvider_ArmorSet] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000001
+  [ScoutArmorSet7 TnDataProvider_ArmorSet] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000001
+  [ScoutArmorSet7 TnDataProvider_ArmorSet] DLCSteamAppIdToBuy=213153
+  [ScoutArmLo7 TnDataProvider_Part] LockedForDLC=true
+  [ScoutArmLo7 TnDataProvider_Part] HiddenForDLC=false
+  [ScoutArmLo7 TnDataProvider_Part] DLCCategory=0x00000050
+  [ScoutArmLo7 TnDataProvider_Part] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000001
+  [ScoutArmLo7 TnDataProvider_Part] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000001
+  [ScoutArmLo7 TnDataProvider_Part] DLCSteamAppIdToBuy=213153
+  [ScoutArmUp7 TnDataProvider_Part] LockedForDLC=true
+  [ScoutArmUp7 TnDataProvider_Part] HiddenForDLC=false
+  [ScoutArmUp7 TnDataProvider_Part] DLCCategory=0x00000050
+  [ScoutArmUp7 TnDataProvider_Part] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000001
+  [ScoutArmUp7 TnDataProvider_Part] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000001
+  [ScoutArmUp7 TnDataProvider_Part] DLCSteamAppIdToBuy=213153
+  [ScoutChest7 TnDataProvider_Part] LockedForDLC=true
+  [ScoutChest7 TnDataProvider_Part] HiddenForDLC=false
+  [ScoutChest7 TnDataProvider_Part] DLCCategory=0x00000050
+  [ScoutChest7 TnDataProvider_Part] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000001
+  [ScoutChest7 TnDataProvider_Part] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000001
+  [ScoutChest7 TnDataProvider_Part] DLCSteamAppIdToBuy=213153
+  [ScoutHead7 TnDataProvider_Part] LockedForDLC=true
+  [ScoutHead7 TnDataProvider_Part] HiddenForDLC=false
+  [ScoutHead7 TnDataProvider_Part] DLCCategory=0x00000050
+  [ScoutHead7 TnDataProvider_Part] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000001
+  [ScoutHead7 TnDataProvider_Part] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000001
+  [ScoutHead7 TnDataProvider_Part] DLCSteamAppIdToBuy=213153
+  [ScoutLegs7 TnDataProvider_Part] LockedForDLC=true
+  [ScoutLegs7 TnDataProvider_Part] HiddenForDLC=false
+  [ScoutLegs7 TnDataProvider_Part] DLCCategory=0x00000050
+  [ScoutLegs7 TnDataProvider_Part] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000001
+  [ScoutLegs7 TnDataProvider_Part] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000001
+  [ScoutLegs7 TnDataProvider_Part] DLCSteamAppIdToBuy=213153
+  [ScoutWheels7 TnDataProvider_Part] LockedForDLC=true
+  [ScoutWheels7 TnDataProvider_Part] HiddenForDLC=false
+  [ScoutWheels7 TnDataProvider_Part] DLCCategory=0x00000050
+  [ScoutWheels7 TnDataProvider_Part] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000001
+  [ScoutWheels7 TnDataProvider_Part] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000001
+  [ScoutWheels7 TnDataProvider_Part] DLCSteamAppIdToBuy=213153
+  [ScoutArmorSet13 TnDataProvider_ArmorSet] LockedForDLC=true
+  [ScoutArmorSet13 TnDataProvider_ArmorSet] HiddenForDLC=false
+  [ScoutArmorSet13 TnDataProvider_ArmorSet] DLCCategory=0x00300000
+  [ScoutArmorSet13 TnDataProvider_ArmorSet] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000002
+  [ScoutArmorSet13 TnDataProvider_ArmorSet] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000002
+  [ScoutArmorSet13 TnDataProvider_ArmorSet] DLCSteamAppIdToBuy=213154
+  [ScoutArmLo13 TnDataProvider_Part] LockedForDLC=true
+  [ScoutArmLo13 TnDataProvider_Part] HiddenForDLC=false
+  [ScoutArmLo13 TnDataProvider_Part] DLCCategory=0x00300000
+  [ScoutArmLo13 TnDataProvider_Part] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000002
+  [ScoutArmLo13 TnDataProvider_Part] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000002
+  [ScoutArmLo13 TnDataProvider_Part] DLCSteamAppIdToBuy=213154
+  [ScoutArmUp13 TnDataProvider_Part] LockedForDLC=true
+  [ScoutArmUp13 TnDataProvider_Part] HiddenForDLC=false
+--- TransEngineUnitTesting.ini (47 hits) ---
+  [Engine.Engine] NetworkDevice=IpDrv.TDwNetDriver
+  [Engine.Engine] GameEngine=UnUnit.UnitTestingGameEngine
+  [Engine.Engine] DefaultOnlineSubsystemName=TestTransGame.MockTnOnlineSubsystem
+  [IpDrv.TcpNetDriver] ConnectionTimeout=8
+  [IpDrv.TcpNetDriver] InitialConnectTimeout=60
+  [IpDrv.TcpNetDriver] AckTimeout=1.0
+  [IpDrv.TcpNetDriver] RelevantTimeout=5.0
+  [IpDrv.TcpNetDriver] SpawnPrioritySeconds=1.0
+  [IpDrv.TcpNetDriver] ServerTravelPause=4.0
+  [IpDrv.UdpBeacon] BeaconTimeout=5.0
+  [Editor.EditorEngine] EditPackages=Demonware
+  [Editor.EditorEngine] EditPackages=OnlineSubsystemLive
+  [Editor.EditorEngine] EditPackages=OnlineSubsystemDemonware
+  [DevOptions.Shaders] bPromptToRetryFailedShaderCompiles=false
+  [IpDrv.OnlineGameInterfaceImpl] LanQueryTimeout=2.0
+  [Engine.OnlineSubsystem] NamedInterfaceDefs=(InterfaceName=PlaylistManager,InterfaceClassName="TransGame.TnOnlinePlaylistManager")
+  [LiveSock] bUseSecureConnections=false
+  [IpDrv.ReservationBeacon] ConnectionTypeName=Demonware.ReservationBeaconConnectionDemonware
+  [IpDrv.ReservationBeacon] ReservationRequestTimeoutRange=(Min=15,Max=20)
+  [IpDrv.ReservationBeacon] HostReceiveHeartbeatTimeoutTraveling=50
+  [IpDrv.ReservationBeacon] HostReceiveHeartbeatTimeoutConnected=10
+  [IpDrv.ReservationBeacon] ClientReceiveHeartbeatTimeoutTraveling=50
+  [IpDrv.ReservationBeacon] ClientReceiveHeartbeatTimeoutConnected=10
+  [IpDrv.TDwNetDriver] ConnectionTimeout=8
+  [IpDrv.TDwNetDriver] InitialConnectTimeout=50
+  [IpDrv.TDwNetDriver] AckTimeout=1.0
+  [IpDrv.TDwNetDriver] RelevantTimeout=5.0
+  [IpDrv.TDwNetDriver] SpawnPrioritySeconds=1.0
+  [IpDrv.TDwNetDriver] ServerTravelPause=4.0
+  [IpDrv.TDwNetDriver] StunServerUS=stun.us.demonware.net
+  [IpDrv.TDwNetDriver] StunServerEU=stun.eu.demonware.net
+  [IpDrv.TDwNetDriver] StunServerJP=stun.jp.demonware.net
+  [IpDrv.TDwNetDriver] StunServerAU=stun.au.demonware.net
+  [OnlineSubsystemDemonware.OnlineSubsystemDemonware] ProfileDataFilename=transprofile
+  [OnlineSubsystemDemonware.OnlineSubsystemDemonware] PresenceClassName=TransGame.TnDemonwarePresence
+  [OnlineSubsystemDemonware.DemonwareAccountService] AuthAddressStringDev=wfc2-pc-auth.dev.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] AuthAddressStringCert=wfc2-pc-auth.dev.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] AuthAddressStringLive=wfc2-pc-auth.prod.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] LSGAddressStringDev=wfc2-pc-lobby.dev.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] LSGAddressStringCert=wfc2-pc-lobby.dev.demonware.net
+  [OnlineSubsystemDemonware.DemonwareAccountService] LSGAddressStringLive=wfc2-pc-lobby.prod.demonware.net
+  [Engine.OnlinePresenceTable] PresenceSection=DemonwareRichPresence
+  [Demonware.DemonwareLobbyService] CheckConnectionStatusTimeout=8
+  [HM_Engine.HmStatisticsUploader] Timeout=20
+  [HM_Engine.HmStatisticsPublisherHttp] PostUrl=http://hmstelemetry.activision.com/Statistics/PostStatistics.aspx
+  [CrashReport] CrashQueryURL=http://hmstelemetry/Crash/CrashRequestQuery.aspx?StackTraceCRC=%u
+  [TransGame.TnOnlineStatusMessageBox] SecondaryLoginTimeout=30.0
+--- TransLevels.ini (20 hits) ---
+  [L02a_DefendTheArk_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCCategory=0x00001100
+  [L02a_DefendTheArk_BASE_m TnDataProvider_MapInfo] AlternateCharacterPS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000003
+  [L02a_DefendTheArk_BASE_m TnDataProvider_MapInfo] AlternateCharacterPS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000003
+  [L02a_DefendTheArk_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCSteamAppIdToBuy=213155
+  [L02a_DefendTheArk_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCSteamAppIdAlsoInPacks=213151
+  [L02b_DestroyAllMortars_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCCategory=0x00001100
+  [L02b_DestroyAllMortars_BASE_m TnDataProvider_MapInfo] AlternateCharacterPS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000003
+  [L02b_DestroyAllMortars_BASE_m TnDataProvider_MapInfo] AlternateCharacterPS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000003
+  [L02b_DestroyAllMortars_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCSteamAppIdToBuy=213155
+  [L02b_DestroyAllMortars_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCSteamAppIdAlsoInPacks=213151
+  [L04c_FlyingFortress_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCCategory=0x0000900
+  [L04c_FlyingFortress_BASE_m TnDataProvider_MapInfo] AlternateCharacterPS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000003
+  [L04c_FlyingFortress_BASE_m TnDataProvider_MapInfo] AlternateCharacterPS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000003
+  [L04c_FlyingFortress_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCSteamAppIdToBuy=213155
+  [L04c_FlyingFortress_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCSteamAppIdAlsoInPacks=213152
+  [L09_FinalFight_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCCategory=0x00001100
+  [L09_FinalFight_BASE_m TnDataProvider_MapInfo] AlternateCharacterPS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000003
+  [L09_FinalFight_BASE_m TnDataProvider_MapInfo] AlternateCharacterPS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000003
+  [L09_FinalFight_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCSteamAppIdToBuy=213155
+  [L09_FinalFight_BASE_m TnDataProvider_MapInfo] AlternateCharacterDLCSteamAppIdAlsoInPacks=213151
+--- TransPlaylists.ini (14 hits) ---
+  [TransGame.TnOnlinePlaylistManager] Playlists=(PlaylistId=1,Name="CivilWarPlaylist",ContentIds=(0),ConfiguredGames=((GameSettingId=0,GameSettingsClassName="TransGame.TnOnlineGameSettingsTDMPublic")))
+  [TransGame.TnOnlinePlaylistManager] Playlists=(PlaylistId=2,Name="DeathmatchPlaylist",ContentIds=(0),ConfiguredGames=((GameSettingId=0,GameSettingsClassName="TransGame.TnOnlineGameSettingsDMPublic")))
+  [TransGame.TnOnlinePlaylistManager] Playlists=(PlaylistId=3,Name="ConquestPlaylist",ContentIds=(0),ConfiguredGames=((GameSettingId=0,GameSettingsClassName="TransGame.TnOnlineGameSettingsDOMPublic")))
+  [TransGame.TnOnlinePlaylistManager] Playlists=(PlaylistId=4,Name="PowerStrugglePlaylist",ContentIds=(0),ConfiguredGames=((GameSettingId=0,GameSettingsClassName="TransGame.TnOnlineGameSettingsKOTHPublic")))
+  [TransGame.TnOnlinePlaylistManager] Playlists=(PlaylistId=5,Name="CaptureTheFlagPlaylist",ContentIds=(0),ConfiguredGames=((GameSettingId=0,GameSettingsClassName="TransGame.TnOnlineGameSettingsCTFPublic")))
+  [TransGame.TnOnlinePlaylistManager] Playlists=(PlaylistId=6,Name="HeadHunterPlaylist",ContentIds=(0),ConfiguredGames=((GameSettingId=0,GameSettingsClassName="TransGame.TnOnlineGameSettingsHHPublic")))
+  [TransGame.TnOnlinePlaylistManager] Playlists=(PlaylistId=7,Name="SurvivalPlaylist",ContentIds=(0),ConfiguredGames=((GameSettingId=0,GameSettingsClassName="TransGame.TnOnlineGameSettingsSVPublic")))
+  [CivilWarPlaylistData TnDataProvider_OnlinePlaylist] PlaylistId=1
+  [DeathmatchPlaylistData TnDataProvider_OnlinePlaylist] PlaylistId=2
+  [ConquestPlaylistData TnDataProvider_OnlinePlaylist] PlaylistId=3
+  [PowerStrugglePlaylistData TnDataProvider_OnlinePlaylist] PlaylistId=4
+  [CaptureTheFlagPlaylistData TnDataProvider_OnlinePlaylist] PlaylistId=5
+  [HeadHunterPlaylistData TnDataProvider_OnlinePlaylist] PlaylistId=6
+  [SurvivalPlaylistData TnDataProvider_OnlinePlaylist] PlaylistId=7
+--- TransWeapons.ini (14 hits) ---
+  [ShockwaveGun TnDataProvider_Weapon] LockedForDLC=true
+  [ShockwaveGun TnDataProvider_Weapon] HiddenForDLC=false
+  [ShockwaveGun TnDataProvider_Weapon] DLCCategory=0x00000500
+  [ShockwaveGun TnDataProvider_Weapon] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000003
+  [ShockwaveGun TnDataProvider_Weapon] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000003
+  [ShockwaveGun TnDataProvider_Weapon] DLCSteamAppIdToBuy=213155
+  [ShockwaveGun TnDataProvider_Weapon] DLCSteamAppIdAlsoInPacks=213151
+  [RetroScopedPistol TnDataProvider_Weapon] LockedForDLC=true
+  [RetroScopedPistol TnDataProvider_Weapon] HiddenForDLC=false
+  [RetroScopedPistol TnDataProvider_Weapon] DLCCategory=0x00000300
+  [RetroScopedPistol TnDataProvider_Weapon] PS3DLCProductIdNa=UP0002-BLUS30681_00-TFOCNADLC0000003
+  [RetroScopedPistol TnDataProvider_Weapon] PS3DLCProductIdEu=EP0002-BLES01153_00-TFOCEUDLC0000003
+  [RetroScopedPistol TnDataProvider_Weapon] DLCSteamAppIdToBuy=213155
+  [RetroScopedPistol TnDataProvider_Weapon] DLCSteamAppIdAlsoInPacks=213151
+
+==================== INT: TELETRAAN / SAVE / NETWORK / UNLOCK ====================
+--- DLCMaps__TransGame.int (4 hits) ---
+  [DemonwareRichPresence] DWPR_DLCMAP01=Fortress
+  [DemonwareRichPresence] DWPR_DLCMAP02=Havoc
+  [DemonwareRichPresence] DWPR_DLCMAP03=Forsaken
+  [DemonwareRichPresence] DWPR_DLCMAP04=District
+--- Engine.int (2 hits) ---
+  [Errors] CorruptDLCTitle=Content Damaged
+  [Errors] CorruptDLCMessage=A content package appears damaged or unreadable.  Please re-download the damaged content package.
+--- Engine_360.int (1 hits) ---
+  [Errors] CorruptDLCMessage=A content package appears damaged or unreadable.  Please re-download the damaged content package.
+--- Engine_PS3.int (1 hits) ---
+  [Errors] CorruptDLCMessage=A content package appears damaged or unreadable.  Please re-download the damaged content package.
+--- Switchboard.int (11 hits) ---
+  [WL_DX_TLTRN] DX_TLTRN_LK017864=Teletraan system failure.
+  [WL_DX_TLTRN] DX_TLTRN_LK018332=Grimlock reformat incompatible with Teletraan
+  [WL_DX_TLTRN] DX_TLTRN_LK020145=Teletraan system failure.
+  [WL_DX_PERCPT] DX_PERCPT_LK018554=Fellow Autobots. Per Technological Directive 8-4-Beta-1, initiated by Optimus Prime, executed by myself, Perceptor, and my team, Teletraan sub-terminals have been brought back online where possible in inhabitable facilities and structures across Cybertron. Though antiquated by standards we have come to expect, the Teletraan terminals are perfectly functional and efficient and every soldier is encouraged to check in and upgrade or repair your weapons when necessary.
+  [WL_DX_SIDSWP] DX_SIDSWP_LK018566=Ark Inspection Log 1155. Though behind schedule by several solar cycles, Teletraan 1 was successfully integrated into the ARK spacecraft. Teletraan was brought online seamlessly and immediately assumed its central role in tactical artificial intelligence, mission/battle control, surveillance and onboard communication as per specification.
+  [WL_DX_SLDA01] DX_SLDA01_LK014930=We gotta get these Teletraan components on the Ark!
+  [WL_DX_WARPTH] DX_WARPTH_LK016111=You might want to gear up at the Teletraan terminal.
+  [WL_DX_WARPTH] DX_WARPTH_LK016117=You find any schematics, you should be able to upload them to Teletraan, then they'll be available from any terminal.
+  [WL_DX_RTCHET] DX_RTCHET_LK018264=Take this fuse from Teletraan, it should reactivate the service lift!
+  [WL_DX_RTCHET] DX_RTCHET_LK018366=Teletraan, Full Damage Analysis on all decks.
+  [WL_DX_SNDWAV] DX_SNDWAV_LK017937=Access Teletraan System!
+--- TransGame.int (51 hits) ---
+  [TnPlayerFileHandler] FileDescriptions[0]=(GameName="TRANSFORMERS: Fall of Cybertron", Subtitle="Custom Characters", Detail="")
+  [TnOnlineGameSettingsBase] EngageText[18]=Make your voice heard within the TRANSFORMERS' Community by rating weapons, upgrades, and T.E.C.H. equipment at a Teletraan 1 store.
+  [TnOnlineGameSettingsCPSolo] EngageText[0]=Fallen enemies drop Energon Shards which are used at Teletraan 1 stores to upgrade your weapons and buy T.E.C.H. equipment.
+  [TnOnlineGameSettingsCPSolo] EngageText[1]=Data-Scan Blueprints, scattered throughout Cybertron, unlock new weapons and equipment at the Teletraan 1 store.
+  [TnOnlineGameSettingsCPSolo] EngageText[19]=Make your voice heard within the TRANSFORMERS' Community by rating weapons, upgrades, and T.E.C.H. equipment at a Teletraan 1 store.
+  [TnOnlineGameSettingsCPSolo] EngageText[23]=Teletraan 1 recognizes individuals, but is unable to determine a Robot's faction due to a glitch within its data loop switch.
+  [TnOnlineGameSettingsCPSolo] EngageText[28]=T.E.C.H. equipment has a one time use before it must be re-purchased at a Teletraan 1 store.
+  [TnOnlineGameSettingsCPSolo] EngageText[30]=Upgrade your total health, vehicle armor, movement speed, and more at a Teletraan 1 store near you! Offer void on Junkion.
+  [TnOnlineGameSettingsCPSolo] EngageText[54]=Don't forget to upgrade your weapons at a Teletraan 1 store to improve their handling and power.
+  [TnOnlineGameSettingsCPSolo] EngageText[65]=The weapon stats displayed at the Teletraan 1 store will help you choose the right weapon for the battle ahead.
+  [TnOnlineGameSettingsCPSolo] EngageText[81]=Purchase T.E.C.H. equipment at a Teletraan 1 store to aid you in battle.
+  [TnOnlineGameSettingsCPSolo] EngageText[94]=A select variety of weapons and T.E.C.H. equipment are unlocked by default within the Teletraan 1 store.
+  [TnOnlineGameSettingsSV] EngageText[18]=Make your voice heard within the TRANSFORMERS' Community by rating weapons, upgrades, and T.E.C.H. equipment at a Teletraan 1 store.
+  [ContextualCommands] UseStore=Press <<UseInteract>> to Access TELETRAAN 1 Store
+  [ContextualCommands] L09_FinalFight_HudText_LastChance=<font color="#FFCC00">WARNING:</font> Teletraan 1 is going offline soon. This is your last chance to make purchases!
+  [Objectives] L02a_DefendTheArk_OBJ04=Go to the Armory and access Teletraan 1
+  [PointOfInterest] L02a_POI_Teletran=Teletraan 1 Store
+  [StoreHealth TnDataProvider_Skill] Description=Health is completely refilled every time you interact with a Teletraan 1 Store
+  [StoreAmmo TnDataProvider_Skill] Description=Ammo for all weapons is refilled every time you interact with a Teletraan 1 Store
+  [DemonwareRichPresence] DWPR_DLCMAP01=Fortress
+  [DemonwareRichPresence] DWPR_DLCMAP02=Havoc
+  [DemonwareRichPresence] DWPR_DLCMAP03=Forsaken
+  [DemonwareRichPresence] DWPR_DLCMAP04=District
+  [DemonwareRichPresence] DWPR_DLCMAP05=Metropolis
+  [DemonwareRichPresence] DWPR_DLCMAP06=Pulse
+  [DemonwareRichPresence] DWPR_DLCMAP07=Horizon
+  [DemonwareRichPresence] DWPR_DLCMAP08=Surge
+  [DemonwareRichPresence] DWPR_DLCMAP09=Turmoil
+  [DemonwareRichPresence] DWPR_DLCMAP10=Impact
+  [DemonwareRichPresence] DWPR_DLCMAP11=Void
+  [DemonwareRichPresence] DWPR_DLCMAP12=Pressure
+  [DemonwareRichPresence] DWPR_DLCMAP13=Beacon
+  [DemonwareRichPresence] DWPR_DLCMAP14=Badlands
+  [DemonwareRichPresence] DWPR_DLCMAP15=Desolation
+  [DemonwareRichPresence] DWPR_DLCMAP16=Exodus
+  [DemonwareRichPresence] DWPR_DLCMAP17=Unobtanium
+  [DemonwareRichPresence] DWPR_DLCMAP18=Fusion
+  [DemonwareRichPresence] DWPR_DLCMAP19=Sector
+  [DemonwareRichPresence] DWPR_DLCMAP20=Fragment
+  [DemonwareRichPresence] DWPR_DLCMAP21=Static
+--- UIText.int (28 hits) ---
+  [ButtonHints] BuyDLC=Buy DLC
+  [CustomCharacter] DLC=DLC
+  [CustomCharacter] DLCReadyTitle=Update
+  [CustomCharacter] DLCReadyDesc=Refreshing downloadable content.
+  [Customization] Custom=Custom Character
+  [Customization] NameDesc=Enter a name for this custom character build.
+  [Extras] UnlockWithM3Difficulty=Complete Chapter III: Metroplex Heeds the Call
+  [Extras] UnlockWithM13Difficulty=Complete Chapter XIII: Till All Are One
+  [Lobby] PublicDescMultiplayer=Join an open online game and earn XP for your custom characters.
+  [Lobby] SelectCharacterDesc=Select a custom character.
+  [Lobby] Teletraan1=Teletraan 1
+  [Lobby] Teletraan1Desc=View game Challenges, Leaderboards, and Prime Mode options.
+  [MessagePrompts] LoadingTitle=Please Wait...
+  [MessagePrompts] LoadingProfile=Loading Profile
+  [MessagePrompts] InitializingDLC=Initializing Downloadable Content
+  [MessagePrompts] RestoreCorruptCustomTransformers=Custom characters are corrupt.  Attempt to restore from the TRANSFORMERS: FoC server? Selecting Cancel will disable saving of Custom Characters.
+  [MessagePrompts] ResetCorruptCustomTransformers=Restore custom characters failed. Selecting Continue will disable saving of Custom Characters.
+  [MessagePrompts] ResetCorruptCustomTransformersServiceUnavailable=The TRANSFORMERS: FoC server is not available at this time and so a restore is not possible. Selecting Continue will disable saving of Custom Characters.
+  [MessagePrompts] NotConnectedToDemonware=The TRANSFORMERS: FoC server is not available at this time. Please try again later.
+  [MessagePrompts] ResetCharConfirm=All custom character changes will be lost, proceed?
+  [MessagePrompts] WaitingForAsyncTitle=Communicating
+  [MessagePrompts] WaitingForAsyncMessage=Communicating with Teletraan 1...
+  [MessagePrompts] HostMigrationTitle=Host Migration
+  [MessagePrompts] DLCContentRemovedTitle=Downloadable Content Unavailable
+  [MessagePrompts] DLCContentRemovedMessage=Storage device for some downloadable content is no longer connected.  The following content is no longer available:
+  [MessagePrompts] CopiedCustomCharsOverwriteMessage=The saved Custom Characters file belongs to a different user and cannot be loaded. Select Continue to select save data to delete or press the PS button to quit.
+  [Store] BuyDLC=Buy DLC
+  [Store] DLC=DLC
+--- UIText_360.int (9 hits) ---
+  [Lobby] PublicDescMultiplayer=Join an open online game and earn XP for your custom characters.
+  [MessagePrompts] DLCContentRemovedTitle=Downloadable Content Unavailable
+  [MessagePrompts] DLCContentRemovedMessage=Storage device for some downloadable content is no longer connected.  The following content is no longer available:
+  [MessagePrompts] ConnectionToDemonwareDropped=You must be signed into an Xbox LIVE enabled Gamer Profile, have an active network connection and be connected to the TRANSFORMERS: Fall of Cybertron server to play Xbox LIVE matches.
+  [MessagePrompts] RestoreCorruptCustomTransformers=Custom characters are corrupt.  Attempt to restore from the TRANSFORMERS: FoC server? Selecting Cancel will disable saving of Custom Characters.
+  [MessagePrompts] ResetCorruptCustomTransformersServiceUnavailable=The TRANSFORMERS: FoC server is not available at this time and so a restore is not possible. Selecting Continue will disable saving of Custom Characters.
+  [MessagePrompts] NotConnectedToDemonware=The TRANSFORMERS: FoC server is not available at this time. Please try again later.
+  [MessagePrompts] NotLoggedInMarketplace=You must be signed in to an Xbox LIVE Enabled Gamer Profile to buy downloadable content. Would you like to sign in now? If you sign in to a Gamer Profile, you will be returned to the Press START Screen and lose any unsaved progress.
+  [MessagePrompts] ResetDLCCharacterParts=One or more Downloadable content packages appears to be missing or damaged. Continuing will overwrite your Custom Characters save and all content from the missing or damaged content packages will be replaced with a default item. All XP and progression will still be saved and you can re-download the missing or damaged downloadable content packages from the Xbox LIVE Marketplace or in the Custom Character Creation Menu.
+--- UIText_PS3.int (5 hits) ---
+  [Lobby] PublicDescMultiplayer=Join an open online game and earn XP for your custom characters.
+  [MessagePrompts] DLCContentRemovedTitle=Downloadable Content Unavailable
+  [MessagePrompts] DLCContentRemovedMessage=Storage device for some downloadable content is no longer connected.  The following content is no longer available:
+  [MessagePrompts] ConnectionToDemonwareDropped=You must be logged in to PlayStation Network, have an active network connection and be connected to the TRANSFORMERS: Fall of Cybertron server to play PlayStation Network matches.
+  [MessagePrompts] RestoreCorruptCustomTransformers=Custom characters are corrupt.  Custom Characters will be downloaded from TRANSFORMERS: Fall of Cybertron server.  Saving of Custom Characters will be disabled until Custom Characters file is deleted.
+--- Engine.int (2 hits) ---
+  [Errors] CorruptDLCTitle=Content Damaged
+  [Errors] CorruptDLCMessage=A content package appears damaged or unreadable.  Please re-download the damaged content package.
+--- Startup.int (1 hits) ---
+  [General] Detecting=Detecting 3D video devices, please wait...

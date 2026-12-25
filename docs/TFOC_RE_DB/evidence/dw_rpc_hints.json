@@ -1,0 +1,668 @@
+[
+  {
+    "name": "bdCounter::incrementCounters",
+    "log_xref": "0xf21cb5",
+    "hints": [
+      "00F21CA3: call        00F2CFC0",
+      "00F21CAD: push        180F5B0h",
+      "00F21CB2: push        33h",
+      "00F21CB4: push        180F590h",
+      "00F21CB9: push        180F578h",
+      "00F21CBE: push        180F56Ch",
+      "00F21CC3: push        1505BE4h",
+      "00F21CC8: push        1",
+      "00F21CCA: call        00F34B00",
+      "00F21CE1: call        dword ptr ds:[01361118h]",
+      "00F21CF6: push        1",
+      "00F21CF8: call        eax"
+    ]
+  },
+  {
+    "name": "bdCounter::getCounterTotals",
+    "log_xref": "0xf21df4",
+    "hints": [
+      "00F21E02: push        1505BE4h",
+      "00F21E07: push        1",
+      "00F21E09: call        00F34B00",
+      "00F21E1A: call        00F21400",
+      "00F21E21: push        180F5D0h",
+      "00F21E26: push        5Dh",
+      "00F21E28: push        180F5F4h",
+      "00F21E2D: push        180F578h",
+      "00F21E32: push        180F56Ch",
+      "00F21E37: push        1505BE4h",
+      "00F21E3C: push        1",
+      "00F21E3E: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdMatchMaking::createSession",
+    "log_xref": "0xf22025",
+    "hints": [
+      "00F22013: call        00F2CFC0",
+      "00F2201D: push        180F5B0h",
+      "00F22022: push        2Dh",
+      "00F22024: push        180F64Ch",
+      "00F22029: push        180F62Ch",
+      "00F2202E: push        180F620h",
+      "00F22033: push        1505BE4h",
+      "00F22038: push        1",
+      "00F2203A: call        00F34B00",
+      "00F22049: push        1",
+      "00F2204C: call        00F21400",
+      "00F22060: call        dword ptr ds:[01361118h]"
+    ]
+  },
+  {
+    "name": "bdMatchMaking::deleteSession",
+    "log_xref": "0xf2214d",
+    "hints": [
+      "00F2213B: call        00F2CFC0",
+      "00F22145: push        180F5B0h",
+      "00F2214A: push        71h",
+      "00F2214C: push        180F66Ch",
+      "00F22151: push        180F62Ch",
+      "00F22156: push        180F620h",
+      "00F2215B: push        1505BE4h",
+      "00F22160: push        1",
+      "00F22162: call        00F34B00",
+      "00F22179: call        dword ptr ds:[01361118h]",
+      "00F2218E: push        1",
+      "00F22190: call        eax"
+    ]
+  },
+  {
+    "name": "bdMatchMaking::findSessionFromID",
+    "log_xref": "0xf22270",
+    "hints": [
+      "00F2225B: call        00F2CFC0",
+      "00F22265: push        180F5B0h",
+      "00F2226A: push        84h",
+      "00F2226F: push        180F68Ch",
+      "00F22274: push        180F62Ch",
+      "00F22279: push        180F620h",
+      "00F2227E: push        1505BE4h",
+      "00F22283: push        1",
+      "00F22285: call        00F34B00",
+      "00F22294: push        1",
+      "00F22297: call        00F21400",
+      "00F222AB: call        dword ptr ds:[01361118h]"
+    ]
+  },
+  {
+    "name": "bdMatchMaking::findSessions",
+    "log_xref": "0xf223e2",
+    "hints": [
+      "00F223EB: push        180F620h",
+      "00F223F0: push        1505BE4h",
+      "00F223F5: push        1",
+      "00F223F7: call        00F34B00",
+      "00F22408: call        00F21400",
+      "00F2240F: push        180F5D0h",
+      "00F22414: push        0CAh",
+      "00F22419: push        180F6B0h",
+      "00F2241E: push        180F62Ch",
+      "00F22423: push        180F620h",
+      "00F22428: push        1505BE4h",
+      "00F2242D: push        1"
+    ]
+  },
+  {
+    "name": "bdMatchMaking::inviteToSession",
+    "log_xref": "0xf224e1",
+    "hints": [
+      "00F224D6: push        180F6F0h",
+      "00F224DB: push        132h",
+      "00F224E0: push        180F6CCh",
+      "00F224E5: push        180F62Ch",
+      "00F224EA: push        180F620h",
+      "00F224EF: push        180E524h",
+      "00F224F4: push        2",
+      "00F224F6: call        00F34B00",
+      "00F22507: push        2Ch",
+      "00F2250B: call        00F1B260",
+      "00F22521: push        1",
+      "00F22526: call        00F2DAD0"
+    ]
+  },
+  {
+    "name": "bdMatchMaking::submitPerformance",
+    "log_xref": "0xf22762",
+    "hints": [
+      "00F2276B: push        180F620h",
+      "00F22770: push        1505BE4h",
+      "00F22775: push        1",
+      "00F22777: call        00F34B00",
+      "00F22781: push        180F5D0h",
+      "00F22786: push        17Eh",
+      "00F2278B: push        180F734h",
+      "00F22790: push        180F62Ch",
+      "00F22795: push        180F620h",
+      "00F2279A: push        1505BE4h",
+      "00F2279F: push        1",
+      "00F227A1: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdMatchMaking::getPerformanceValues",
+    "log_xref": "0xf228ea",
+    "hints": [
+      "00F228F3: push        180F620h",
+      "00F228F8: push        1505BE4h",
+      "00F228FD: push        1",
+      "00F228FF: call        00F34B00",
+      "00F22910: call        00F21400",
+      "00F22917: push        180F5D0h",
+      "00F2291C: push        1CCh",
+      "00F22921: push        180F758h",
+      "00F22926: push        180F62Ch",
+      "00F2292B: push        180F620h",
+      "00F22930: push        1505BE4h",
+      "00F22935: push        1"
+    ]
+  },
+  {
+    "name": "bdMatchMaking::startNotifyTask",
+    "log_xref": "0xf22a7a",
+    "hints": [
+      "00F22A83: push        180F620h",
+      "00F22A88: push        1505BE4h",
+      "00F22A8D: push        1",
+      "00F22A8F: call        00F34B00",
+      "00F22A99: push        180F5D0h",
+      "00F22A9E: push        20Fh",
+      "00F22AA3: push        180F77Ch",
+      "00F22AA8: push        180F62Ch",
+      "00F22AAD: push        180F620h",
+      "00F22AB2: push        1505BE4h",
+      "00F22AB7: push        1",
+      "00F22AB9: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdTitleUtilities::recordEvent",
+    "log_xref": "0xf22bc0",
+    "hints": [
+      "00F22B1E: push        6",
+      "00F22B2E: call        00F22980",
+      "00F22B4E: push        7",
+      "00F22B5E: call        00F22980",
+      "00F22B95: push        11CACC1h",
+      "00F22BB8: push        180F858h",
+      "00F22BBD: push        41h",
+      "00F22BBF: push        180F838h",
+      "00F22BC4: push        180F7D4h",
+      "00F22BC9: push        180F7C4h",
+      "00F22BD0: push        1714C3Ch",
+      "00F22BDC: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdTitleUtilities::recordEventBin",
+    "log_xref": "0xf22cf0",
+    "hints": [
+      "00F22C8F: push        180F7C4h",
+      "00F22C94: push        180E524h",
+      "00F22C99: push        2",
+      "00F22C9B: call        00F34B00",
+      "00F22CC5: push        11CACC1h",
+      "00F22CE8: push        180F8E8h",
+      "00F22CED: push        52h",
+      "00F22CEF: push        180F8C0h",
+      "00F22CF4: push        180F7D4h",
+      "00F22CF9: push        180F7C4h",
+      "00F22D00: push        1714C3Ch",
+      "00F22D0C: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdTitleUtilities::getServerTime",
+    "log_xref": "0xf22ea2",
+    "hints": [
+      "00F22E8D: call        00F2CFC0",
+      "00F22E97: push        180F5B0h",
+      "00F22E9C: push        0A3h",
+      "00F22EA1: push        180F954h",
+      "00F22EA6: push        180F7D4h",
+      "00F22EAB: push        180F7C4h",
+      "00F22EB0: push        1505BE4h",
+      "00F22EB5: push        1",
+      "00F22EB7: call        00F34B00",
+      "00F22EC6: push        1",
+      "00F22EC9: call        00F21400",
+      "00F22EDD: call        dword ptr ds:[01361118h]"
+    ]
+  },
+  {
+    "name": "bdGroup::setGroups",
+    "log_xref": "0xf2300e",
+    "hints": [
+      "00F23017: push        180F974h",
+      "00F2301C: push        1505BE4h",
+      "00F23021: push        1",
+      "00F23023: call        00F34B00",
+      "00F2302D: push        180F5D0h",
+      "00F23032: push        35h",
+      "00F23034: push        180F990h",
+      "00F23039: push        180F97Ch",
+      "00F2303E: push        180F974h",
+      "00F23043: push        1505BE4h",
+      "00F23048: push        1",
+      "00F2304A: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdStats::writeStats",
+    "log_xref": "0xf23533",
+    "hints": [
+      "00F23521: call        00F2CFC0",
+      "00F2352B: push        180F5B0h",
+      "00F23530: push        38h",
+      "00F23532: push        180FA40h",
+      "00F23537: push        180FA2Ch",
+      "00F2353C: push        180FA24h",
+      "00F23541: push        1505BE4h",
+      "00F23546: push        1",
+      "00F23548: call        00F34B00",
+      "00F2355F: call        dword ptr ds:[01361118h]",
+      "00F23574: push        1",
+      "00F23576: call        eax"
+    ]
+  },
+  {
+    "name": "bdStats::readStatsByRank",
+    "log_xref": "0xf23666",
+    "hints": [
+      "00F23674: push        1505BE4h",
+      "00F23679: push        1",
+      "00F2367B: call        00F34B00",
+      "00F2368C: call        00F21400",
+      "00F23693: push        180F5D0h",
+      "00F23698: push        5Ch",
+      "00F2369A: push        180FA54h",
+      "00F2369F: push        180FA2Ch",
+      "00F236A4: push        180FA24h",
+      "00F236A9: push        1505BE4h",
+      "00F236AE: push        1",
+      "00F236B0: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdStats::readStatsByPivot",
+    "log_xref": "0xf237d9",
+    "hints": [
+      "00F237E2: push        180FA24h",
+      "00F237E7: push        1505BE4h",
+      "00F237EC: push        1",
+      "00F237EE: call        00F34B00",
+      "00F237FF: call        00F21400",
+      "00F23806: push        180F5D0h",
+      "00F2380B: push        0F0h",
+      "00F23810: push        180FA70h",
+      "00F23815: push        180FA2Ch",
+      "00F2381A: push        180FA24h",
+      "00F2381F: push        1505BE4h",
+      "00F23824: push        1"
+    ]
+  },
+  {
+    "name": "bdStats::readStatsByEntityID",
+    "log_xref": "0xf2396a",
+    "hints": [
+      "00F23973: push        180FA24h",
+      "00F23978: push        1505BE4h",
+      "00F2397D: push        1",
+      "00F2397F: call        00F34B00",
+      "00F23990: call        00F21400",
+      "00F23997: push        180F5D0h",
+      "00F2399C: push        182h",
+      "00F239A1: push        180FA8Ch",
+      "00F239A6: push        180FA2Ch",
+      "00F239AB: push        180FA24h",
+      "00F239B0: push        1505BE4h",
+      "00F239B5: push        1"
+    ]
+  },
+  {
+    "name": "bdStorage::uploadFile",
+    "log_xref": "0xf23b2f",
+    "hints": [
+      "00F23B1E: call        00F1B9C0",
+      "00F23B27: push        180F5D0h",
+      "00F23B2C: push        47h",
+      "00F23B2E: push        180FAC4h",
+      "00F23B33: push        180FAACh",
+      "00F23B38: push        17F65A4h",
+      "00F23B3D: push        1505BE4h",
+      "00F23B42: push        1",
+      "00F23B44: call        00F34B00",
+      "00F23B5E: call        dword ptr ds:[01361118h]",
+      "00F23B73: push        1",
+      "00F23B75: call        eax"
+    ]
+  },
+  {
+    "name": "bdStorage::removeFile",
+    "log_xref": "0xf23ceb",
+    "hints": [
+      "00F23CD7: call        00F1B9C0",
+      "00F23CE0: push        180F5D0h",
+      "00F23CE5: push        0A4h",
+      "00F23CEA: push        180FADCh",
+      "00F23CEF: push        180FAACh",
+      "00F23CF4: push        17F65A4h",
+      "00F23CF9: push        1505BE4h",
+      "00F23CFE: push        1",
+      "00F23D00: call        00F34B00",
+      "00F23D1A: call        dword ptr ds:[01361118h]",
+      "00F23D2F: push        1",
+      "00F23D31: call        eax"
+    ]
+  },
+  {
+    "name": "bdStorage::getFile",
+    "log_xref": "0xf23e9f",
+    "hints": [
+      "00F23EB2: push        1",
+      "00F23EB4: call        00F34B00",
+      "00F23EC3: push        1",
+      "00F23EC6: call        00F21400",
+      "00F23ECD: push        180F5D0h",
+      "00F23ED2: push        0C6h",
+      "00F23ED7: push        180FAF4h",
+      "00F23EDC: push        180FAACh",
+      "00F23EE1: push        17F65A4h",
+      "00F23EE6: push        1505BE4h",
+      "00F23EEB: push        1",
+      "00F23EEE: push        cs"
+    ]
+  },
+  {
+    "name": "bdStorage::listFilesByOwner",
+    "log_xref": "0xf24065",
+    "hints": [
+      "00F24051: call        00F1BEE0",
+      "00F2405A: push        180F5D0h",
+      "00F2405F: push        141h",
+      "00F24064: push        180FB08h",
+      "00F24069: push        180FAACh",
+      "00F2406E: push        17F65A4h",
+      "00F24073: push        1505BE4h",
+      "00F24078: push        1",
+      "00F2407A: call        00F34B00",
+      "00F24091: call        dword ptr ds:[01361118h]",
+      "00F240A6: push        1",
+      "00F240A8: call        eax"
+    ]
+  },
+  {
+    "name": "bdStorage::getPublisherFile",
+    "log_xref": "0xf2420b",
+    "hints": [
+      "00F24219: push        1505BE4h",
+      "00F2421E: push        1",
+      "00F24220: call        00F34B00",
+      "00F2422F: push        1",
+      "00F24232: call        00F21400",
+      "00F24239: push        180F5D0h",
+      "00F2423E: push        18Dh",
+      "00F24243: push        180FB24h",
+      "00F24248: push        180FAACh",
+      "00F2424D: push        17F65A4h",
+      "00F24252: push        1505BE4h",
+      "00F24257: push        1"
+    ]
+  },
+  {
+    "name": "bdKeyArchive::write",
+    "log_xref": "0xf249b3",
+    "hints": [
+      "00F249BC: push        180FC38h",
+      "00F249C1: push        1505BE4h",
+      "00F249C6: push        1",
+      "00F249C8: call        00F34B00",
+      "00F249D2: push        180F5D0h",
+      "00F249D7: push        4Fh",
+      "00F249D9: push        180FC64h",
+      "00F249DE: push        180FC44h",
+      "00F249E3: push        180FC38h",
+      "00F249E8: push        1505BE4h",
+      "00F249ED: push        1",
+      "00F249EF: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdKeyArchive::read",
+    "log_xref": "0xf24b63",
+    "hints": [
+      "00F24B71: push        1505BE4h",
+      "00F24B76: push        1",
+      "00F24B78: call        00F34B00",
+      "00F24B89: call        00F21400",
+      "00F24B90: push        180F5D0h",
+      "00F24B95: push        7Ah",
+      "00F24B97: push        180FC78h",
+      "00F24B9C: push        180FC44h",
+      "00F24BA1: push        180FC38h",
+      "00F24BA6: push        1505BE4h",
+      "00F24BAB: push        1",
+      "00F24BAD: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdMessaging::getNotifications",
+    "log_xref": "0xf24e85",
+    "hints": [
+      "00F24E8E: push        180FCACh",
+      "00F24E93: push        1505BE4h",
+      "00F24E98: push        1",
+      "00F24E9A: call        00F34B00",
+      "00F24EAB: call        00F21400",
+      "00F24EB2: push        180F5D0h",
+      "00F24EB7: push        1DFh",
+      "00F24EBC: push        180FCD4h",
+      "00F24EC1: push        180FCB8h",
+      "00F24EC6: push        180FCACh",
+      "00F24ECB: push        1505BE4h",
+      "00F24ED0: push        1"
+    ]
+  },
+  {
+    "name": "bdMessaging::createChatChannel",
+    "log_xref": "0xf24fd2",
+    "hints": [
+      "00F24FBD: call        00F2CFC0",
+      "00F24FC7: push        180F5B0h",
+      "00F24FCC: push        20Ch",
+      "00F24FD1: push        180FCF4h",
+      "00F24FD6: push        180FCB8h",
+      "00F24FDB: push        180FCACh",
+      "00F24FE0: push        1505BE4h",
+      "00F24FE5: push        1",
+      "00F24FE7: call        00F34B00",
+      "00F24FF6: push        1",
+      "00F24FF9: call        00F21400",
+      "00F2500D: call        dword ptr ds:[01361118h]"
+    ]
+  },
+  {
+    "name": "bdMessaging::subscribeToChannel",
+    "log_xref": "0xf25106",
+    "hints": [
+      "00F2510F: push        180FCACh",
+      "00F25114: push        1505BE4h",
+      "00F25119: push        1",
+      "00F2511B: call        00F34B00",
+      "00F25125: push        180F5D0h",
+      "00F2512A: push        22Ah",
+      "00F2512F: push        180FD14h",
+      "00F25134: push        180FCB8h",
+      "00F25139: push        180FCACh",
+      "00F2513E: push        1505BE4h",
+      "00F25143: push        1",
+      "00F25145: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdMessaging::unsubscribeFromChannel",
+    "log_xref": "0xf25256",
+    "hints": [
+      "00F2525F: push        180FCACh",
+      "00F25264: push        1505BE4h",
+      "00F25269: push        1",
+      "00F2526B: call        00F34B00",
+      "00F25275: push        180F5D0h",
+      "00F2527A: push        243h",
+      "00F2527F: push        180FD34h",
+      "00F25284: push        180FCB8h",
+      "00F25289: push        180FCACh",
+      "00F2528E: push        1505BE4h",
+      "00F25293: push        1",
+      "00F25295: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdMessaging::sendToChannel",
+    "log_xref": "0xf253b6",
+    "hints": [
+      "00F253BF: push        180FCACh",
+      "00F253C4: push        1505BE4h",
+      "00F253C9: push        1",
+      "00F253CB: call        00F34B00",
+      "00F253D5: push        180F5D0h",
+      "00F253DA: push        27Dh",
+      "00F253DF: push        180FD58h",
+      "00F253E4: push        180FCB8h",
+      "00F253E9: push        180FCACh",
+      "00F253EE: push        1505BE4h",
+      "00F253F3: push        1",
+      "00F253F5: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdMessaging::whisperToChannelMember",
+    "log_xref": "0xf2552a",
+    "hints": [
+      "00F25533: push        180FCACh",
+      "00F25538: push        1505BE4h",
+      "00F2553D: push        1",
+      "00F2553F: call        00F34B00",
+      "00F25549: push        180F5D0h",
+      "00F2554E: push        29Eh",
+      "00F25553: push        180FD74h",
+      "00F25558: push        180FCB8h",
+      "00F2555D: push        180FCACh",
+      "00F25562: push        1505BE4h",
+      "00F25567: push        1",
+      "00F25569: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdFriends::proposeFriendship",
+    "log_xref": "0xf27a56",
+    "hints": [
+      "00F27A45: call        00F1BFB0",
+      "00F27A4E: push        180F5D0h",
+      "00F27A53: push        39h",
+      "00F27A55: push        181019Ch",
+      "00F27A5A: push        1810184h",
+      "00F27A5F: push        1810174h",
+      "00F27A64: push        1505BE4h",
+      "00F27A69: push        1",
+      "00F27A6B: call        00F34B00",
+      "00F27A82: call        dword ptr ds:[01361118h]",
+      "00F27A97: push        1",
+      "00F27A99: call        eax"
+    ]
+  },
+  {
+    "name": "bdFriends::getIncomingProposals",
+    "log_xref": "0xf27db6",
+    "hints": [
+      "00F27DBF: push        1810174h",
+      "00F27DC4: push        1505BE4h",
+      "00F27DC9: push        1",
+      "00F27DCB: call        00F34B00",
+      "00F27DDC: call        00F21400",
+      "00F27DE3: push        180F5D0h",
+      "00F27DE8: push        126h",
+      "00F27DED: push        18101DCh",
+      "00F27DF2: push        1810184h",
+      "00F27DF7: push        1810174h",
+      "00F27DFC: push        1505BE4h",
+      "00F27E01: push        1"
+    ]
+  },
+  {
+    "name": "bdFriends::acceptProposal",
+    "log_xref": "0xf27f16",
+    "hints": [
+      "00F27F1F: push        1810174h",
+      "00F27F24: push        1505BE4h",
+      "00F27F29: push        1",
+      "00F27F2B: call        00F34B00",
+      "00F27F35: push        180F5D0h",
+      "00F27F3A: push        13Fh",
+      "00F27F3F: push        18101FCh",
+      "00F27F44: push        1810184h",
+      "00F27F49: push        1810174h",
+      "00F27F4E: push        1505BE4h",
+      "00F27F53: push        1",
+      "00F27F55: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdFriends::rejectProposal",
+    "log_xref": "0xf28066",
+    "hints": [
+      "00F2806F: push        1810174h",
+      "00F28074: push        1505BE4h",
+      "00F28079: push        1",
+      "00F2807B: call        00F34B00",
+      "00F28085: push        180F5D0h",
+      "00F2808A: push        177h",
+      "00F2808F: push        1810218h",
+      "00F28094: push        1810184h",
+      "00F28099: push        1810174h",
+      "00F2809E: push        1505BE4h",
+      "00F280A3: push        1",
+      "00F280A5: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdFriends::removeFriend",
+    "log_xref": "0xf281b6",
+    "hints": [
+      "00F281BF: push        1810174h",
+      "00F281C4: push        1505BE4h",
+      "00F281C9: push        1",
+      "00F281CB: call        00F34B00",
+      "00F281D5: push        180F5D0h",
+      "00F281DA: push        1AFh",
+      "00F281DF: push        1810234h",
+      "00F281E4: push        1810184h",
+      "00F281E9: push        1810174h",
+      "00F281EE: push        1505BE4h",
+      "00F281F3: push        1",
+      "00F281F5: call        00F34B00"
+    ]
+  },
+  {
+    "name": "bdFriends::removeAllFriends",
+    "log_xref": "0xf282f2",
+    "hints": [
+      "00F282DD: call        00F2CFC0",
+      "00F282E7: push        180F5B0h",
+      "00F282EC: push        1DEh",
+      "00F282F1: push        181024Ch",
+      "00F282F6: push        1810184h",
+      "00F282FB: push        1810174h",
+      "00F28300: push        1505BE4h",
+      "00F28305: push        1",
+      "00F28307: call        00F34B00",
+      "00F2831E: call        dword ptr ds:[01361118h]",
+      "00F28333: push        1",
+      "00F28335: call        eax"
+    ]
+  }
+]

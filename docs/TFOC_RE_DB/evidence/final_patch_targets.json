@@ -1,0 +1,919 @@
+{
+  "rtti_relevant": [
+    ".?AVbdCounterValue@@",
+    ".?AVbdFileData@@",
+    ".?AVbdFileInfo@@",
+    ".?AVbdKeyValuePair@@",
+    ".?AVbdSecurityKeyMapListener@@",
+    ".?AVbdStatsInfo@@"
+  ],
+  "bd_deserializers": [
+    "bdCookie::deserialize",
+    "bdCookieEchoChunk::deserialize",
+    "bdDTLSData::deserialize",
+    "bdGameInfo::deserialize",
+    "bdMatchMakingInfo::deserialize",
+    "bdPacket::deserialize",
+    "bdPerformanceValue::deserialize",
+    "bdQoSReplyPacket::deserialize",
+    "bdRemoteTask::deserialize",
+    "bdSAckChunk::deserialize",
+    "bdSessionInvite::deserialize",
+    "bdStatsInfo::deserialize"
+  ],
+  "static_dis": {
+    "IsAlternateCharacterLockedForDLC_0x54D990": [
+      "0054D990: mov         eax,dword ptr [esp+4]",
+      "0054D994: mov         eax,dword ptr [eax+10h]",
+      "0054D997: push        eax",
+      "0054D998: call        00C547C0",
+      "0054D99D: mov         ecx,dword ptr [esp+8]",
+      "0054D9A1: mov         dword ptr [ecx],eax",
+      "0054D9A3: ret         8",
+      "0054D9A6: int         3",
+      "0054D9A7: int         3",
+      "0054D9A8: int         3",
+      "0054D9A9: int         3",
+      "0054D9AA: int         3",
+      "0054D9AB: int         3",
+      "0054D9AC: int         3",
+      "0054D9AD: int         3",
+      "0054D9AE: int         3",
+      "0054D9AF: int         3",
+      "0054D9B0: mov         eax,dword ptr ds:[019FCD88h]",
+      "0054D9B5: test        eax,eax",
+      "0054D9B7: jne         0054D9C3",
+      "0054D9B9: call        007FF510",
+      "0054D9BE: mov         eax,dword ptr ds:[019FCD88h]",
+      "0054D9C3: ret",
+      "0054D9C4: int         3",
+      "0054D9C5: int         3",
+      "0054D9C6: int         3",
+      "0054D9C7: int         3",
+      "0054D9C8: int         3",
+      "0054D9C9: int         3",
+      "0054D9CA: int         3",
+      "0054D9CB: int         3",
+      "0054D9CC: int         3",
+      "0054D9CD: int         3",
+      "0054D9CE: int         3",
+      "0054D9CF: int         3",
+      "0054D9D0: push        15DE074h",
+      "0054D9D5: call        006A7F00",
+      "0054D9DA: add         esp,4",
+      "0054D9DD: mov         dword ptr ds:[019F6CD4h],eax",
+      "0054D9E2: jmp         007424B0",
+      "0054D9E7: int         3",
+      "0054D9E8: int         3",
+      "0054D9E9: int         3",
+      "0054D9EA: int         3",
+      "0054D9EB: int         3",
+      "0054D9EC: int         3",
+      "0054D9ED: int         3",
+      "0054D9EE: int         3",
+      "0054D9EF: int         3",
+      "0054D9F0: push        ebp",
+      "0054D9F1: mov         ebp,esp",
+      "0054D9F3: push        ecx",
+      "0054D9F4: mov         dword ptr [ebp-4],ecx",
+      "0054D9F7: mov         ecx,dword ptr [ebp-4]",
+      "0054D9FA: call        00581230",
+      "0054D9FF: 8B",
+      "0054DA00: inc         ebp"
+    ],
+    "bdKeyArchive_read_start_0xF24A10": [
+      "00F24A10: mov         ecx,dword ptr [ebp-10h]",
+      "00F24A13: test        ecx,ecx",
+      "00F24A15: je          00F24A1F",
+      "00F24A17: mov         eax,dword ptr [ecx]",
+      "00F24A19: mov         edx,dword ptr [eax]",
+      "00F24A1B: push        1",
+      "00F24A1D: call        edx",
+      "00F24A1F: mov         eax,edi",
+      "00F24A21: mov         ecx,dword ptr [ebp-0Ch]",
+      "00F24A24: mov         dword ptr fs:[00000000h],ecx",
+      "00F24A2B: pop         ecx",
+      "00F24A2C: pop         edi",
+      "00F24A2D: pop         esi",
+      "00F24A2E: pop         ebx",
+      "00F24A2F: mov         esp,ebp",
+      "00F24A31: pop         ebp",
+      "00F24A32: ret         18h",
+      "00F24A35: int         3",
+      "00F24A36: int         3",
+      "00F24A37: int         3",
+      "00F24A38: int         3",
+      "00F24A39: int         3",
+      "00F24A3A: int         3",
+      "00F24A3B: int         3",
+      "00F24A3C: int         3",
+      "00F24A3D: int         3",
+      "00F24A3E: int         3",
+      "00F24A3F: int         3",
+      "00F24A40: push        ebp",
+      "00F24A41: mov         ebp,esp",
+      "00F24A43: push        0FFFFFFFFh",
+      "00F24A45: push        11CAECCh",
+      "00F24A4A: mov         eax,dword ptr fs:[00000000h]",
+      "00F24A50: push        eax",
+      "00F24A51: sub         esp,0Ch",
+      "00F24A54: push        ebx",
+      "00F24A55: push        esi",
+      "00F24A56: push        edi",
+      "00F24A57: mov         eax,dword ptr ds:[018E3160h]",
+      "00F24A5C: xor         eax,ebp",
+      "00F24A5E: push        eax",
+      "00F24A5F: lea         eax,[ebp-0Ch]",
+      "00F24A62: mov         dword ptr fs:[00000000h],eax",
+      "00F24A68: mov         dword ptr [ebp-14h],ecx",
+      "00F24A6B: xor         eax,eax",
+      "00F24A6D: mov         dword ptr [ebp-10h],eax",
+      "00F24A70: mov         edi,dword ptr [ebp+8]",
+      "00F24A73: mov         dword ptr [edi],eax",
+      "00F24A75: mov         ebx,dword ptr [ebp+20h]",
+      "00F24A78: push        2Ch",
+      "00F24A7A: mov         dword ptr [ebp-4],eax",
+      "00F24A7D: mov         dword ptr [ebp-10h],1",
+      "00F24A84: lea         esi,[ebx+ebx*2+4Dh]",
+      "00F24A88: call        00F1B260",
+      "00F24A8D: add         esp,4",
+      "00F24A90: 89"
+    ],
+    "OneFrameThreadLag_0x6F4260": [
+      "006F4260: push        esi",
+      "006F4261: add         edi,eax",
+      "006F4263: test        byte ptr [eax+edx*8],ah",
+      "006F4266: add         byte ptr [eax],al",
+      "006F4268: add         byte ptr [ebx+eax*2+84C7014Ah],bl",
+      "006F426F: and         al,0D8h",
+      "006F4271: add         byte ptr [eax],al",
+      "006F4273: add         al,al",
+      "006F4275: and         ebx,dword ptr [ebx+1]",
+      "006F4278: mov         dword ptr [esp+000000E0h],15220C8h",
+      "006F4283: mov         dword ptr [esp+000000E8h],1560938h",
+      "006F428E: mov         dword ptr [esp+000000F0h],154ADFCh",
+      "006F4299: mov         dword ptr [esp+000000F8h],15FB634h",
+      "006F42A4: mov         dword ptr [esp+00000100h],1520078h",
+      "006F42AF: mov         dword ptr [esp+00000104h],eax",
+      "006F42B6: mov         dword ptr [esp+00000108h],1639F3Ch",
+      "006F42C1: lea         eax,[ebx+00000198h]",
+      "006F42C7: mov         dword ptr [esp+0000010Ch],eax",
+      "006F42CE: lea         eax,[ebx+000001B4h]",
+      "006F42D4: mov         dword ptr [esp+00000114h],eax",
+      "006F42DB: lea         eax,[ebx+74h]",
+      "006F42DE: mov         dword ptr [esp+00000124h],eax",
+      "006F42E5: lea         eax,[ebx+000001A0h]",
+      "006F42EB: mov         dword ptr [esp+0000012Ch],eax",
+      "006F42F2: lea         eax,[ebx+70h]",
+      "006F42F5: mov         dword ptr [esp+00000248h],eax",
+      "006F42FC: lea         eax,[ebx+78h]",
+      "006F42FF: mov         dword ptr [esp+00000250h],eax",
+      "006F4306: lea         eax,[ebx+7Ch]",
+      "006F4309: mov         dword ptr [esp+00000260h],eax",
+      "006F4310: lea         eax,[ebx+44h]",
+      "006F4313: mov         dword ptr [esp+00000268h],eax",
+      "006F431A: lea         eax,[ebx+00000180h]",
+      "006F4320: 89"
+    ]
+  },
+  "steam_imports": "Microsoft (R) COFF/PE Dumper Version 14.43.34809.0\nCopyright (C) Microsoft Corporation.  All rights reserved.\n\n\nDump of file <FOC_ROOT>\\Transformers - Fall of Cybertron\\Binaries\\TFOC.exe\n\nFile Type: EXECUTABLE IMAGE\n\n  Section contains the following imports:\n\n    steam_api.dll\n               13619C4 Import Address Table\n               18CB348 Import Name Table\n                     0 time date stamp\n                     0 Index of first forwarder reference\n\n                    A SteamAPI_RestartAppIfNecessary\n                    5 SteamAPI_Init\n                   15 SteamClient\n                    B SteamAPI_RunCallbacks\n                   32 SteamUserStats\n                   33 SteamUtils\n                   14 SteamApps\n                    F SteamAPI_Shutdown\n                   1B SteamFriends\n                   31 SteamUser\n                    9 SteamAPI_RegisterCallback\n                   11 SteamAPI_UnregisterCallback\n\n  Summary\n\n      1A2000 .data\n      56E000 .rdata\n      35E000 .reloc\n       50000 .rsrc\n      F60000 .text\n        1000 .version\n",
+  "live": {
+    "PlayerInput_cls_hdr": {
+      "0x20": "0xa2840000 (None)",
+      "0x24": "0x00000900 ()",
+      "0x28": "0x093f6f20 (Input)",
+      "0x2c": "0x00000000 ()",
+      "0x30": "0x1b3b10a0 (ClearSmoothing)",
+      "0x34": "0x0004014c (ByteProperty)",
+      "0x38": "0x00000000 ()",
+      "0x3c": "0x00000000 ()",
+      "0x40": "0x09536f00 (bSlowerZAcquire)",
+      "0x44": "0x0000002e ()",
+      "0x48": "0x093b40e0 (None)",
+      "0x4c": "0x1b3adf50 (None)",
+      "0x50": "0x00000001 ()",
+      "0x54": "0xffff0002 ()",
+      "0x58": "0x09536fc0 (bSkipOverwriteCheck)",
+      "0x5c": "0x00000006 ()",
+      "0x60": "0x00000018 ()"
+    },
+    "props": {
+      "HmPlayerInput": [
+        {
+          "name": "_MouseMoving",
+          "off": "0x160",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0x16001001",
+            "0x34": "0x0",
+            "0x38": "0x0",
+            "0x3c": "0x0",
+            "0x40": "0x4",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x1724dc0",
+            "0x54": "0x28778000",
+            "0x58": "0x104018",
+            "0x5c": "0x70000",
+            "0x60": "0x16cc320",
+            "0x64": "0x56025",
+            "0x68": "0x4ca1",
+            "0x6c": "0x0"
+          }
+        },
+        {
+          "name": "DisableTargetStickinessUnderMouseControl",
+          "off": "0x160",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0x16001001",
+            "0x34": "0x0",
+            "0x38": "0x4001",
+            "0x3c": "0x0",
+            "0x40": "0x1",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x1b3d5fa0",
+            "0x54": "0x1",
+            "0x58": "0x138038",
+            "0x5c": "0x70086",
+            "0x60": "0x16cc320",
+            "0x64": "0x52026",
+            "0x68": "0x644cd9c5",
+            "0x6c": "0x1ab3"
+          }
+        },
+        {
+          "name": "MouseOrbitRotationCameraBehaviorSensitivityHigh",
+          "off": "0x15c",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "MouseOrbitRotationCameraBehaviorSensitivityLow",
+          "off": "0x158",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "MouseCameraSensitivityY",
+          "off": "0x154",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "MouseCameraSensitivityX",
+          "off": "0x150",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "DeadZone",
+          "off": "0x14c",
+          "vt": "0x17240b0"
+        }
+      ],
+      "OnlineSubsystemDemonware": [
+        {
+          "name": "UnlockAchievementCompleteDelegates",
+          "off": "0x1d4",
+          "vt": "0x17217e8"
+        },
+        {
+          "name": "__OnUnlockAchievementComplete__Delegate",
+          "off": "0x668",
+          "vt": "0x17258a0"
+        },
+        {
+          "name": "__OnDeviceSelectionComplete__Delegate",
+          "off": "0x658",
+          "vt": "0x17258a0"
+        },
+        {
+          "name": "__OnStorageDeviceChange__Delegate",
+          "off": "0x628",
+          "vt": "0x17258a0"
+        },
+        {
+          "name": "CurrentLocalTalker",
+          "off": "0x37c",
+          "vt": "0x17256d0"
+        }
+      ],
+      "PlayerInput": [
+        {
+          "name": "MouseSamplingTotal",
+          "off": "0x148",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "MouseSamples",
+          "off": "0x144",
+          "vt": "0x1723ee0"
+        },
+        {
+          "name": "SmoothedMouse",
+          "off": "0x13c",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "aMouseY",
+          "off": "0xe8",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "aMouseX",
+          "off": "0xe4",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "MouseSensitivity",
+          "off": "0xd4",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "bEnableFOVScaling",
+          "off": "0xc4",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0xc401001",
+            "0x34": "0x0",
+            "0x38": "0x0",
+            "0x3c": "0x0",
+            "0x40": "0x1000",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x1724bf0",
+            "0x54": "0x1b4b4000",
+            "0x58": "0x104018",
+            "0x5c": "0x70000",
+            "0x60": "0x16cc320",
+            "0x64": "0x5a024",
+            "0x68": "0x1d92",
+            "0x6c": "0x0"
+          }
+        },
+        {
+          "name": "bEnableMouseSmoothing",
+          "off": "0xc4",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0xc401001",
+            "0x34": "0x0",
+            "0x38": "0x14000",
+            "0x3c": "0x0",
+            "0x40": "0x800",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x1724dc0",
+            "0x54": "0x1a0f8000",
+            "0x58": "0x104018",
+            "0x5c": "0x70000",
+            "0x60": "0x16cc320",
+            "0x64": "0x56025",
+            "0x68": "0x1da3",
+            "0x6c": "0x1bea0"
+          }
+        },
+        {
+          "name": "bInvertMouse",
+          "off": "0xc4",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0xc401001",
+            "0x34": "0x0",
+            "0x38": "0x14000",
+            "0x3c": "0x0",
+            "0x40": "0x2",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x1724dc0",
+            "0x54": "0x1a664000",
+            "0x58": "0x104018",
+            "0x5c": "0x70000",
+            "0x60": "0x16cc320",
+            "0x64": "0x56025",
+            "0x68": "0x1dad",
+            "0x6c": "0x0"
+          }
+        }
+      ],
+      "TnDataProvider_MapInfo": [
+        {
+          "name": "AlternateCharacterDLCSteamAppIdAlsoInPacks",
+          "off": "0x100",
+          "vt": "0x17217e8"
+        },
+        {
+          "name": "AlternateCharacterDLCSteamAppIdToBuy",
+          "off": "0xfc",
+          "vt": "0x1723ee0"
+        },
+        {
+          "name": "AlternateCharacterPS3DLCProductIdEu",
+          "off": "0xf0",
+          "vt": "0x1721618"
+        },
+        {
+          "name": "AlternateCharacterPS3DLCProductIdNa",
+          "off": "0xe4",
+          "vt": "0x1721618"
+        },
+        {
+          "name": "AlternateCharacterDLCCategory",
+          "off": "0xe0",
+          "vt": "0x1723ee0"
+        },
+        {
+          "name": "AlternateCharacterOptionLocked",
+          "off": "0xdc",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0xdc01001",
+            "0x34": "0x0",
+            "0x38": "0x4000",
+            "0x3c": "0x0",
+            "0x40": "0x2",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x17217e8",
+            "0x54": "0xca9c000",
+            "0x58": "0x104018",
+            "0x5c": "0x70004",
+            "0x60": "0x16cc320",
+            "0x64": "0x52026",
+            "0x68": "0x77de",
+            "0x6c": "0x691f0"
+          }
+        },
+        {
+          "name": "AlternateCharacterOptionVisible",
+          "off": "0xdc",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0xdc01001",
+            "0x34": "0x0",
+            "0x38": "0x4000",
+            "0x3c": "0x0",
+            "0x40": "0x1",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x1724dc0",
+            "0x54": "0xca88000",
+            "0x58": "0x104018",
+            "0x5c": "0x70004",
+            "0x60": "0x16cc320",
+            "0x64": "0x56025",
+            "0x68": "0x77e4",
+            "0x6c": "0x5fb20"
+          }
+        },
+        {
+          "name": "AlternateCharacterProfileSetting",
+          "off": "0xd0",
+          "vt": "0x1721618"
+        },
+        {
+          "name": "DlcId",
+          "off": "0xb4",
+          "vt": "0x1723ee0"
+        }
+      ],
+      "TnDataProvider_OnlinePlaylist": [
+        {
+          "name": "VisibleInMenu",
+          "off": "0x80",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0x8001001",
+            "0x34": "0x0",
+            "0x38": "0x4000",
+            "0x3c": "0x0",
+            "0x40": "0x1",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x490055",
+            "0x54": "0x4c005f",
+            "0x58": "0x760065",
+            "0x5c": "0x6c0065",
+            "0x60": "0x680054",
+            "0x64": "0x6d0075",
+            "0x68": "0x6e0062",
+            "0x6c": "0x690061"
+          }
+        }
+      ],
+      "TnPlayerInput": [
+        {
+          "name": "KbdBindings",
+          "off": "0x204",
+          "vt": "0x17217e8"
+        },
+        {
+          "name": "PadBindings",
+          "off": "0x210",
+          "vt": "0x17217e8"
+        }
+      ],
+      "TnProfileSettings": [
+        {
+          "name": "EnableDevelopmentStore",
+          "off": "0xc0",
+          "vt": "0x1724dc0",
+          "words": {
+            "0x30": "0xc001001",
+            "0x34": "0x0",
+            "0x38": "0x4000",
+            "0x3c": "0x0",
+            "0x40": "0x1",
+            "0x44": "0x0",
+            "0x48": "0x0",
+            "0x4c": "0x0",
+            "0x50": "0x1c735460",
+            "0x54": "0x1",
+            "0x58": "0x138038",
+            "0x5c": "0x70082",
+            "0x60": "0x16cc320",
+            "0x64": "0x60022",
+            "0x68": "0xac393f8b",
+            "0x6c": "0xd4534"
+          }
+        }
+      ],
+      "UIInteraction": [
+        {
+          "name": "MouseButtonRepeatInfo",
+          "off": "0x84",
+          "vt": "0x17256d0"
+        },
+        {
+          "name": "UIJoystickDeadZone",
+          "off": "0x7c",
+          "vt": "0x17240b0"
+        },
+        {
+          "name": "DataStoreManager",
+          "off": "0x74",
+          "vt": "0x1724a20"
+        },
+        {
+          "name": "VfTable_FGlobalDataStoreClientManager",
+          "off": "0x70",
+          "vt": "0x17256d0"
+        }
+      ]
+    },
+    "instances": {
+      "SurvivalPlaylistData": {
+        "addr": "0x1002a140",
+        "words_28_80": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x105144ac",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x7",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x1b28b500",
+          "0xb",
+          "0xb",
+          "0x0"
+        ]
+      },
+      "HeadHunterPlaylistData": {
+        "addr": "0x1002a1e0",
+        "words_28_80": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x105144a0",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x6",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x1b28b560",
+          "0xc",
+          "0xc",
+          "0x0"
+        ]
+      },
+      "CaptureTheFlagPlaylistData": {
+        "addr": "0x1002a280",
+        "words_28_80": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x10514494",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x5",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0xfab8d90",
+          "0x11",
+          "0x11",
+          "0x0"
+        ]
+      },
+      "PowerStrugglePlaylistData": {
+        "addr": "0x1002a0a0",
+        "words_28_80": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x10514488",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x4",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x1b28b580",
+          "0xf",
+          "0xf",
+          "0x0"
+        ]
+      },
+      "ConquestPlaylistData": {
+        "addr": "0x1002a000",
+        "words_28_80": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x1051447c",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x3",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x1b28b420",
+          "0x9",
+          "0x9",
+          "0x0"
+        ]
+      },
+      "DeathmatchPlaylistData": {
+        "addr": "0x10029f60",
+        "words_28_80": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x10514470",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x2",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x1b28b6c0",
+          "0xb",
+          "0xb",
+          "0x0"
+        ]
+      },
+      "CivilWarPlaylistData": {
+        "addr": "0x10029ec0",
+        "words_28_80": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x10514464",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x1",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x1b28b660",
+          "0x10",
+          "0x10",
+          "0x0"
+        ]
+      },
+      "RetroScopedPistol": {
+        "addr": "0x1ba32d00",
+        "words_28_90": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x105126e8",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0xfab6570",
+          "0x12",
+          "0x12",
+          "0xfab64b0",
+          "0x12",
+          "0x12",
+          "0x0",
+          "0x105126dc",
+          "0x1",
+          "0x1",
+          "0x0",
+          "0x0"
+        ]
+      },
+      "ShockwaveGun": {
+        "addr": "0x1ba33000",
+        "words_28_90": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x105126b8",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x1e94e5a0",
+          "0xc",
+          "0xc",
+          "0x1e94e580",
+          "0xd",
+          "0xd",
+          "0x0",
+          "0x105126ac",
+          "0x1",
+          "0x1",
+          "0x0",
+          "0x0"
+        ]
+      },
+      "ScoutArmorSet7": {
+        "addr": "0x1027dc00",
+        "words_28_90": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x100aef64",
+          "0x3",
+          "0x3",
+          "0x14d2a0c",
+          "0x16ba704",
+          "0x1e9468a0",
+          "0xa",
+          "0xa",
+          "0x1e946820",
+          "0xf",
+          "0xf",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0"
+        ]
+      }
+    },
+    "dlc_funcs": [
+      {
+        "name": "UnlockAllLevels",
+        "outer": "TnDebugActionScriptBinding",
+        "obj": "0x1c661f80",
+        "func_va": "0x6a64b0"
+      },
+      {
+        "name": "DebugUnlockAllAchievements",
+        "outer": "TnDebugManager",
+        "obj": "0x1c6cf810",
+        "func_va": "0xb447d0"
+      },
+      {
+        "name": "UnlockStore",
+        "outer": "TnDebugManager",
+        "obj": "0x1c6ca8e0",
+        "func_va": "0xcf2b10"
+      },
+      {
+        "name": "DebugUnlockAllLevels",
+        "outer": "TnDebugManager",
+        "obj": "0x1c6ca6b0",
+        "func_va": "0xc9ae80"
+      },
+      {
+        "name": "IsAlternateCharacterLockedForDLC",
+        "outer": "TnGameActionScriptBinding",
+        "obj": "0x1c716350",
+        "func_va": "0x54d990"
+      },
+      {
+        "name": "ConfirmResetDLCCharacterParts",
+        "outer": "TnLocalPlayer",
+        "obj": "0x1c91f7a0",
+        "func_va": "0xc369e0"
+      },
+      {
+        "name": "ClientUnlockAllAchievements",
+        "outer": "TnPlayerController",
+        "obj": "0x1ca63cd0",
+        "func_va": "0x803d20"
+      }
+    ],
+    "kbd_mouse_entries": [
+      {
+        "idx": 0,
+        "addr": "0x1c7a6c80",
+        "key": "MouseX",
+        "cmd": "Count bXAxis | Axis aMouseX",
+        "num": 28,
+        "max": 28,
+        "flags": "0x0"
+      },
+      {
+        "idx": 1,
+        "addr": "0x1c7a6c94",
+        "key": "MouseY",
+        "cmd": "MoveBind0 | Count bYAxis | Axis aMouseY | Axis aTurn",
+        "num": 53,
+        "max": 53,
+        "flags": "0x0"
+      }
+    ]
+  }
+}

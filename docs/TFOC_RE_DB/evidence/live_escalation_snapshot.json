@@ -1,0 +1,61 @@
+{
+  "map": "ESC_Ark_BASE_m",
+  "PC": "0x39a17800",
+  "PC_name": "TnPlayerControllerCampaign",
+  "Pawn": "0x3a32dc00",
+  "Pawn_name": "TnPlayerPawn",
+  "WorldInfo": "0x104b0700",
+  "WorldInfo_name": "TnWorldInfo",
+  "GEngine": "0x1a3b3100",
+  "live_WorldInfo": {
+    "NetMode": "note: inspect +0x380..+0x520",
+    "TimeDilation(+0x37C)": 1.0,
+    "TimeSeconds(+0x380)": 0.0,
+    "DeltaSeconds(+0x38C)": 0.0,
+    "bPlayersOnly_flags(+0x1E0)": "0x2654",
+    "TimeStepSeconds(+0x458)": 0.032999999821186066,
+    "CameraTimeStepSeconds(+0x45C)": 0.034051138907670975,
+    "DefaultGravityZ(+0x418)": -2940.0,
+    "MaxPhysicsDeltaTime(+0x508)": 0.3333333432674408
+  },
+  "live_Pawn": {
+    "Role(+0x6E)": 3,
+    "RemoteRole(+0x6D)": 1,
+    "NetUpdateFrequency(+0x94)": 100.0,
+    "NetPriority(+0x98)": 3.0,
+    "CustomTimeDilation(+0x68)": 1.0,
+    "Mesh_off": null,
+    "Mesh_ptr": "0x0",
+    "Mesh_name": ""
+  },
+  "Default__TnStoreUnlockHelper": {
+    "addr": "0x1cc41b80",
+    "data": "0x1cc0a400",
+    "num": 38,
+    "max": 38
+  },
+  "StoreUnlockEntries_hex_head": "0000000000000000000000004053b81c0d0000000d000000000000000000000000000000e055b81c0c0000000c000000000000000000000000000000c055b81c0b0000000b0000000000000000000000000000000096681c0800000008000000000000000000000000000000a055b81c0b0000000b0000000000000000000000000000008055b81c0c0000000c0000000000000000000000000000001096681c08000000080000000000000000000000000000006055b81c0a0000000a0000000000000000000000000000002055b81c09000000090000000000000000000000000000004055b81c0d0000000d0000000000000000000000000000000055b81c",
+  "instances_DemonwareStorageReaderWriter": [
+    {
+      "addr": "0x1002faa0",
+      "vt": "0x171f338"
+    }
+  ],
+  "instances_DemonwareKeyArchiveReaderWriter": [
+    {
+      "addr": "0x1002fa00",
+      "vt": "0x171f200"
+    }
+  ],
+  "instances_DemonwareLobbyService": [],
+  "instances_TnLoadProfileStatusMessageBox": [],
+  "instances_TnLoadCustomCharactersStatusMessageBox": [],
+  "instances_TnOnlinePlaylistManager": [
+    {
+      "addr": "0x1c9d23e0",
+      "vt": "0x17697c8"
+    }
+  ],
+  "process_affinity_mask": "0xfff",
+  "system_affinity_mask": "0xfff"
+}

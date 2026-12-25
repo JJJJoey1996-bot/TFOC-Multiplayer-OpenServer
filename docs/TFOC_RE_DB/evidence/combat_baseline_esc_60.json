@@ -1,0 +1,1112 @@
+{
+  "map": "ESC_Ark_BASE_m",
+  "mode": "smallwin",
+  "pid": 35224,
+  "cmd": [
+    "<FOC_ROOT>\\Transformers - Fall of Cybertron\\Binaries\\TFOC.exe",
+    "ESC_Ark_BASE_m",
+    "-windowed",
+    "-resx=640",
+    "-resy=360",
+    "-nosound",
+    "-unattended",
+    "-silent"
+  ],
+  "spawned_at_s": 9.13,
+  "GEngine": "0x1abe3100",
+  "PC": "0x38f98800",
+  "PC_name": "TnPlayerControllerCampaign",
+  "Pawn": "0x38e6be00",
+  "Pawn_name": "TnPlayerPawn",
+  "WorldInfo": "0x1f4d0700",
+  "WorldInfo_name": "TnWorldInfo",
+  "GObjects_count": 111053,
+  "bool_masks_raw": {
+    "bClampListenServerTickRate": {
+      "addr": "0x94a18b0",
+      "words_28_50": [
+        "0x0",
+        "0x938ea00",
+        "0x7401001",
+        "0x0",
+        "0x4000",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bUpdateKinematicBonesFromAnimation": {
+      "addr": "0x122b3430",
+      "words_28_50": [
+        "0x0",
+        "0x122b3480",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x80000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bDynamicNetSpeed": {
+      "addr": "0x1222bef0",
+      "words_28_50": [
+        "0x0",
+        "0x1222bf40",
+        "0x36001001",
+        "0x0",
+        "0x14000",
+        "0x0",
+        "0x1000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bForceMeshObjectUpdates": {
+      "addr": "0x122b39d0",
+      "words_28_50": [
+        "0x0",
+        "0x122b3a20",
+        "0x1f801001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x20",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bPauseAnims": {
+      "addr": "0x122b3840",
+      "words_28_50": [
+        "0x0",
+        "0x122b3890",
+        "0x1f801001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bEnableFullAnimWeightBodies": {
+      "addr": "0x122b3610",
+      "words_28_50": [
+        "0x0",
+        "0x122b3660",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x2000000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bForceUpdateAttachmentsInTick": {
+      "addr": "0x122b35c0",
+      "words_28_50": [
+        "0x0",
+        "0x122b3610",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x1000000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bSkelCompFixed": {
+      "addr": "0x122b34d0",
+      "words_28_50": [
+        "0x0",
+        "0x122b3520",
+        "0x1f401001",
+        "0x0",
+        "0x2",
+        "0x0",
+        "0x200000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bUpdateJointsFromAnimation": {
+      "addr": "0x122b3480",
+      "words_28_50": [
+        "0x0",
+        "0x122b34d0",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x100000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bHasPhysicsAssetInstance": {
+      "addr": "0x122b33e0",
+      "words_28_50": [
+        "0x0",
+        "0x122b3430",
+        "0x1f401001",
+        "0x0",
+        "0x3",
+        "0x0",
+        "0x40000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bNotUpdatingKinematicDueToDistance": {
+      "addr": "0x122b3250",
+      "words_28_50": [
+        "0x0",
+        "0x122b32a0",
+        "0x1f401001",
+        "0x0",
+        "0x2",
+        "0x0",
+        "0x2000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bUpdateSkelWhenNotRendered": {
+      "addr": "0x122b31b0",
+      "words_28_50": [
+        "0x0",
+        "0x122b3200",
+        "0x1f401001",
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x800",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bSkipAllUpdateWhenPhysicsAsleep": {
+      "addr": "0x122b3160",
+      "words_28_50": [
+        "0x0",
+        "0x122b31b0",
+        "0x1f401001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x400",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bUseSingleBodyPhysics": {
+      "addr": "0x122b3110",
+      "words_28_50": [
+        "0x0",
+        "0x122b3160",
+        "0x1f401001",
+        "0x0",
+        "0x2",
+        "0x0",
+        "0x200",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bNoSkeletonUpdate": {
+      "addr": "0x122b2ee0",
+      "words_28_50": [
+        "0x0",
+        "0x122b3020",
+        "0x1f401001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x20",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    },
+    "bTimeStepEnabled": {
+      "addr": "0x1a6a9830",
+      "words_28_50": [
+        "0x0",
+        "0x1a6a9790",
+        "0x1e001001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x800",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724a20"
+      ]
+    },
+    "bRunTimeStep": {
+      "addr": "0x1a6a9790",
+      "words_28_50": [
+        "0x0",
+        "0x1a703070",
+        "0x1e001001",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1a6a8ed0"
+      ]
+    },
+    "bSupportDoubleBufferedPhysics": {
+      "addr": "0x1a703250",
+      "words_28_50": [
+        "0x0",
+        "0x1a7032a0",
+        "0x1e001001",
+        "0x0",
+        "0x4001",
+        "0x0",
+        "0x80000",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1724dc0"
+      ]
+    }
+  },
+  "net_drivers": [
+    {
+      "name": "Default__TcpNetDriver",
+      "addr": "0x92acc00",
+      "vt": "0x1797408",
+      "ConnectionTimeout(+0x50)": 60.0,
+      "InitialConnectTimeout(+0x54)": 60.0,
+      "KeepAliveTime(+0x58)": 0.2,
+      "RelevantTimeout(+0x5C)": 5.0,
+      "ServerTravelPause(+0x64)": 4.0,
+      "MaxClientRate(+0x68)": 10000,
+      "MaxInternetClientRate(+0x6C)": 7000,
+      "NetServerMaxTickRate(+0x70)": 30,
+      "bClampListenServerTickRate(+0x74)": "0x0",
+      "NetConnectionClassName(+0x120)": "IpDrv.TcpipConnection"
+    },
+    {
+      "name": "Default__TDwNetDriver",
+      "addr": "0x918b440",
+      "vt": "0x1797570",
+      "ConnectionTimeout(+0x50)": 8.0,
+      "InitialConnectTimeout(+0x54)": 50.0,
+      "KeepAliveTime(+0x58)": 0.2,
+      "RelevantTimeout(+0x5C)": 5.0,
+      "ServerTravelPause(+0x64)": 4.0,
+      "MaxClientRate(+0x68)": 10000,
+      "MaxInternetClientRate(+0x6C)": 7000,
+      "NetServerMaxTickRate(+0x70)": 30,
+      "bClampListenServerTickRate(+0x74)": "0x0",
+      "NetConnectionClassName(+0x120)": "IpDrv.TDwConnection"
+    }
+  ],
+  "game_infos": [
+    {
+      "name": "Default__GameInfo",
+      "addr": "0x9198880",
+      "vt": "0x173c9a0",
+      "MaxPlayers(+0x230)": 12,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 1.35,
+      "MinTimeMargin(+0x2B8)": -1.0,
+      "AdjustedNetSpeed(+0x2FC)": 0,
+      "TotalNetBandwidth(+0x304)": 32000,
+      "MinDynamicBandwidth(+0x308)": 4000,
+      "MaxDynamicBandwidth(+0x30C)": 7000
+    },
+    {
+      "name": "TnHHGame",
+      "addr": "0x1b814050",
+      "vt": "0x176edf8",
+      "MaxPlayers(+0x230)": 5374036,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 0.0,
+      "MinTimeMargin(+0x2B8)": 0.0,
+      "AdjustedNetSpeed(+0x2FC)": 6357093,
+      "TotalNetBandwidth(+0x304)": 7602176,
+      "MinDynamicBandwidth(+0x308)": 3014771,
+      "MaxDynamicBandwidth(+0x30C)": 0
+    },
+    {
+      "name": "TnCTFGame",
+      "addr": "0x1b8140c0",
+      "vt": "0x176edf8",
+      "MaxPlayers(+0x230)": 5374036,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 0.0,
+      "MinTimeMargin(+0x2B8)": 0.0,
+      "AdjustedNetSpeed(+0x2FC)": 7536672,
+      "TotalNetBandwidth(+0x304)": 7602280,
+      "MinDynamicBandwidth(+0x308)": 3014771,
+      "MaxDynamicBandwidth(+0x30C)": 0
+    },
+    {
+      "name": "TnDOMGame",
+      "addr": "0x1b8141a0",
+      "vt": "0x176edf8",
+      "MaxPlayers(+0x230)": 5374036,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 0.0,
+      "MinTimeMargin(+0x2B8)": 0.0,
+      "AdjustedNetSpeed(+0x2FC)": 34,
+      "TotalNetBandwidth(+0x304)": 461382080,
+      "MinDynamicBandwidth(+0x308)": 34,
+      "MaxDynamicBandwidth(+0x30C)": 34
+    },
+    {
+      "name": "TnTeamGame",
+      "addr": "0x1b814210",
+      "vt": "0x176edf8",
+      "MaxPlayers(+0x230)": 152403968,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 0.0,
+      "MinTimeMargin(+0x2B8)": 0.0,
+      "AdjustedNetSpeed(+0x2FC)": 7143538,
+      "TotalNetBandwidth(+0x304)": 82,
+      "MinDynamicBandwidth(+0x308)": 0,
+      "MaxDynamicBandwidth(+0x30C)": 0
+    },
+    {
+      "name": "GameInfoDataProvider",
+      "addr": "0x1b9fa090",
+      "vt": "0x176f0e8",
+      "MaxPlayers(+0x230)": 24260368,
+      "MaxTimeMargin(+0x2B0)": 0.0,
+      "TimeMarginSlack(+0x2B4)": 0.0,
+      "MinTimeMargin(+0x2B8)": 0.0,
+      "AdjustedNetSpeed(+0x2FC)": 23,
+      "TotalNetBandwidth(+0x304)": 25,
+      "MinDynamicBandwidth(+0x308)": 0,
+      "MaxDynamicBandwidth(+0x30C)": 0
+    }
+  ],
+  "WorldInfo_live": {
+    "bFlags(+0x1E0)": "0x2654",
+    "TimeDilation(+0x37C)": 1.0,
+    "TimeSeconds(+0x380)": 6.2527,
+    "RealTimeSeconds(+0x384)": 11.0837,
+    "DeltaSeconds(+0x38C)": 0.016684,
+    "NetMode(+0x3E4)": 0,
+    "DefaultGravityZ(+0x418)": -2940.0,
+    "RBPhysicsGravityScaling(+0x420)": 1.0,
+    "MoveRepSize(+0x438)": 42.0,
+    "TimeStepSeconds(+0x458)": 0.033,
+    "CameraTimeStepSeconds(+0x45C)": 0.016684,
+    "MaxPhysicsDeltaTime(+0x508)": 0.333333,
+    "PhysicsSceneTiming(+0x50C)_hex": "010000008988883c05000000b0ad103b",
+    "PhysicsSceneTiming_f32": [
+      0.0,
+      0.01667,
+      0.0,
+      0.00221
+    ],
+    "Game_ptr(+0x3F0_search)": null
+  },
+  "PC_live": {
+    "bFlags(+0x360)": "0x10001100",
+    "MaxResponseTime(+0x36C)": 0.125,
+    "TimeMargin(+0x3E0)": -0.1,
+    "MaxTimeMargin(+0x3E8)": 0.0,
+    "MaxAutonomousMoveDeltaTime(+0x400)": 0.037,
+    "MaxAutonomousMoveIterations(+0x404)": 3,
+    "ProgressTimeOut(+0x458)": 8.0
+  },
+  "active_skel_count": 100,
+  "active_pawns_found": [
+    {
+      "name": "TnPlayerPawn",
+      "addr": "0x38e6be00",
+      "loc": [
+        -688.2,
+        -10514.9,
+        124.4
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phys": 1,
+      "role": 3,
+      "nuf": 100.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPawnAimAnimator",
+      "addr": "0x30185320",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPawnIncidentalDialogService",
+      "addr": "0x31d32eb0",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPawnNoiseService",
+      "addr": "0x35120ff0",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phys": 102,
+      "role": 19,
+      "nuf": 0.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPawnLockOnVictimService",
+      "addr": "0x31d32ee0",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPawnCollisionService",
+      "addr": "0x32335bf8",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phys": 16,
+      "role": 26,
+      "nuf": 0.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPawnAudioService",
+      "addr": "0x39108080",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 230,
+      "nuf": 0.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPawnPhysicsService",
+      "addr": "0x32336468",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        250.0,
+        20000.0
+      ],
+      "phys": 16,
+      "role": 26,
+      "nuf": 0.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPawnWeaponService",
+      "addr": "0x31d32f10",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.0,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPlayAnimationOnPawnAction",
+      "addr": "0x2ffd71a0",
+      "loc": [
+        0.0,
+        0.0,
+        2023424.0
+      ],
+      "vel": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.1,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPlayAnimationOnPawnAction",
+      "addr": "0x2ffd7200",
+      "loc": [
+        0.0,
+        0.0,
+        2025472.0
+      ],
+      "vel": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.1,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPlayAnimationOnPawnAction",
+      "addr": "0x2ffd7260",
+      "loc": [
+        0.0,
+        0.0,
+        2027520.0
+      ],
+      "vel": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.1,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPlayAnimationOnPawnAction",
+      "addr": "0x2ffd72c0",
+      "loc": [
+        0.0,
+        0.0,
+        2029568.0
+      ],
+      "vel": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.1,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPlayAnimationOnPawnAction",
+      "addr": "0x2ffd7320",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "phys": 0,
+      "role": 0,
+      "nuf": 0.1,
+      "minRB": 0.0
+    },
+    {
+      "name": "TnPlayAnimationOnPawnAction",
+      "addr": "0x2ffd7380",
+      "loc": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vel": [
+        0.0,
+        0.0,
+        5.0
+      ],
+      "phys": 4,
+      "role": 7,
+      "nuf": 725.0,
+      "minRB": 0.0
+    }
+  ],
+  "active_skels": [
+    {
+      "addr": "0x1a6fec00",
+      "name": "SkeletalMeshComponent0",
+      "SkeletalMesh(+0x208)": "WEP_Barrier_AB_SKEL",
+      "PhysicsAsset(+0x254)": "WEP_Barrier_AB_PHYS",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x100c0102",
+      "flags_1F8": "0x30",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1b490c00",
+      "name": "MeshA",
+      "SkeletalMesh(+0x208)": "AP_KMine_SKEL",
+      "PhysicsAsset(+0x254)": "AP_KMine_SKEL_Physics",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10080102",
+      "flags_1F8": "0x10",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1b490800",
+      "name": "MeshA",
+      "SkeletalMesh(+0x208)": "AP_KMine_SKEL",
+      "PhysicsAsset(+0x254)": "AP_KMine_SKEL_Physics",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10080102",
+      "flags_1F8": "0x10",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1b490400",
+      "name": "MeshA",
+      "SkeletalMesh(+0x208)": "AP_KMine_SKEL",
+      "PhysicsAsset(+0x254)": "AP_KMine_SKEL_Physics",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10080102",
+      "flags_1F8": "0x10",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1a6fcc00",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_DetPack_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F8": "0x30",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1a6fbc00",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_DetPack_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F8": "0x30",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x9230400",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "AP_DetPack_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10280102",
+      "flags_1F8": "0x30",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1f4b7000",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "RB_RustCannonR_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10080102",
+      "flags_1F8": "0x10",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1f4b6000",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "RB_AssaultRifleR_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10080102",
+      "flags_1F8": "0x10",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    },
+    {
+      "addr": "0x1f4b5c00",
+      "name": "SkeletalMeshComponent",
+      "SkeletalMesh(+0x208)": "RB_BazookaR_SKEL",
+      "PhysicsAsset(+0x254)": "",
+      "PhysicsAssetInstance(+0x258)": "0x0",
+      "PAI_BodiesNum": 0,
+      "PAI_m_havokRagdoll(+0x70)": "0x0",
+      "PAI_PhysicsWorldHandle(+0x98)": "0x0",
+      "body0": null,
+      "flags_1F4": "0x10080102",
+      "flags_1F8": "0x10",
+      "flags_2AC": "0x0",
+      "PhysicsWeight(+0x25C)": 0.0,
+      "GlobalAnimRateScale(+0x260)": 1.0,
+      "MinDistFactorForKinematicUpdate(+0x334)": 0.0,
+      "FramesPhysicsAsleep(+0x33C)": 0,
+      "TickTag(+0x32C)": 0,
+      "DeltaTimeSum(+0x3D0)": 0.0,
+      "PredictedLODLevel(+0x320)": 0,
+      "AnimTickArray_num(+0x21C)": 0,
+      "AnimAlwaysTickArray_num(+0x228)": 0,
+      "SkelControlTickArray_num(+0x24C)": 0
+    }
+  ],
+  "frame_stats": {
+    "polls": 1595,
+    "sample_sec": 4.002,
+    "unique_TimeSeconds_frames": 241,
+    "measured_fps": 60.22,
+    "dt_min_ms": 16.667,
+    "dt_median_ms": 16.667,
+    "dt_p99_ms": 16.689,
+    "dt_max_ms": 16.7
+  },
+  "skel_tick_summary": {
+    "0x1a6fec00": {
+      "tick_changes": 0,
+      "frames_observed": 241,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1b490c00": {
+      "tick_changes": 0,
+      "frames_observed": 241,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1b490800": {
+      "tick_changes": 0,
+      "frames_observed": 241,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1b490400": {
+      "tick_changes": 0,
+      "frames_observed": 241,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1a6fcc00": {
+      "tick_changes": 0,
+      "frames_observed": 241,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    },
+    "0x1a6fbc00": {
+      "tick_changes": 0,
+      "frames_observed": 241,
+      "tick_ratio": 0.0,
+      "DeltaTimeSum_nonzero_count": 0,
+      "DeltaTimeSum_max": 0.0,
+      "asleep_max": 0
+    }
+  },
+  "pawn_loc_samples_head": [
+    [
+      6.286,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ],
+    [
+      6.3027,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ],
+    [
+      6.3193,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ],
+    [
+      6.336,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ],
+    [
+      6.3527,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ]
+  ],
+  "pawn_loc_samples_tail": [
+    [
+      10.2196,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ],
+    [
+      10.2362,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ],
+    [
+      10.2529,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ],
+    [
+      10.2696,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ],
+    [
+      10.2862,
+      -688.16,
+      -10514.9,
+      124.37,
+      1
+    ]
+  ],
+  "GEngine_caps": {
+    "MaxFPSInt(+0x590)": 60,
+    "MaxSmoothedFrameRate(+0x664)": 60.0,
+    "MinSmoothedFrameRate(+0x668)": 15.0,
+    "NetClientTicksPerSecond(+0x510)": 200.0
+  }
+}
